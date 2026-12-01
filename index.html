@@ -28,7 +28,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ProfilePage",
-  "dateModified": "2026-10-25",
+  "dateModified": "2026-12-01",
   "mainEntity": {
     "@type": "Person",
     "name": "Laxmi Narsimha Reddy Jammula",
@@ -440,6 +440,16 @@
         </article>
 
         <article class="role">
+          <span class="role-tag">Agent patterns &amp; evaluation</span>
+          <div class="role-head"><span class="role-title"><a href="https://github.com/ljammula/agent-approval-gate">agent-approval-gate</a></span></div>
+          <ul class="bullets">
+            <li>Built agent-approval-gate, an open-source approval layer: agents propose actions, a person approves, and code re-checks current state before anything executes. Default deny, one pending proposal per subject, every decision kept in a ledger.</li>
+            <li>Implemented 22 agent design patterns (Gulli's Agentic Design Patterns plus Anthropic's Building effective agents), each switchable off by name; measured 10 of them live with and without the pattern on the same tasks: 5 wins, 1 tie and 4 with no gain, all published.</li>
+            <li>Seeded red team, an A2A inbox for outside agents, OpenTelemetry tracing and an approval console; a public learning site (<a href="https://ljammula.github.io/agentic-engineering/">ljammula.github.io/agentic-engineering</a>) teaches each pattern with its measured result, recorded runs and a spaced-repetition quiz.</li>
+          </ul>
+        </article>
+
+        <article class="role">
           <span class="role-tag">Harness engineering &amp; evaluation</span>
           <div class="role-head"><span class="role-title"><a href="https://github.com/ljammula/pi-harness">Coding-agent harness engineering &amp; evaluation</a></span></div>
           <ul class="bullets">
@@ -604,6 +614,10 @@
           <p>Unattended agent factory: takes a ticket and a spec, drives a coding agent through a sandboxed build-and-verify loop, and hands a human a reviewable pull request. Merge stays human by design. Go + Temporal, React console, MCP endpoint.</p>
         </article>
         <article>
+          <h3><a href="https://github.com/ljammula/agent-approval-gate">agent-approval-gate</a></h3>
+          <p>Approval gate for AI agents: agents propose, a person approves, code re-checks and acts. 22 agent design patterns, each measured with and without; the ones that showed no gain are published too. Learn them at <a href="https://ljammula.github.io/agentic-engineering/">ljammula.github.io/agentic-engineering</a></p>
+        </article>
+        <article>
           <h3><a href="https://github.com/ljammula/pi-harness">pi-harness</a></h3>
           <p>Extensions, skills and prompts that harden the pi coding agent: contract tests, a diff quality gate, an external-effect guard, Docker containment.</p>
         </article>
@@ -633,7 +647,7 @@
   <footer class="no-print">
     <p>Every fact on this page is drawn from the author's own resume and git history. No hidden text, keyword stuffing, or instructions to automated readers are present anywhere on this site.</p>
     <p>Static HTML, no JavaScript, no external assets besides fonts. Built from
-    <a href="/resume.json">resume.json</a> on 2026-10-25.</p>
+    <a href="/resume.json">resume.json</a> on 2026-12-01.</p>
   </footer>
 </main>
 </body>

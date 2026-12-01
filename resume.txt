@@ -31,6 +31,20 @@ buildgate (https://github.com/ljammula/buildgate)
   them; measured by how many real tickets reach an accepted pull request with no
   human intervention, on Go, Python, Java, Ruby, and React Native repositories.
 
+agent-approval-gate (https://github.com/ljammula/agent-approval-gate)
+- Built agent-approval-gate, an open-source approval layer: agents propose
+  actions, a person approves, and code re-checks current state before anything
+  executes. Default deny, one pending proposal per subject, every decision kept
+  in a ledger.
+- Implemented 22 agent design patterns (Gulli's Agentic Design Patterns plus
+  Anthropic's Building effective agents), each switchable off by name; measured
+  10 of them live with and without the pattern on the same tasks: 5 wins, 1 tie
+  and 4 with no gain, all published.
+- Seeded red team, an A2A inbox for outside agents, OpenTelemetry tracing and an
+  approval console; a public learning site
+  (https://ljammula.github.io/agentic-engineering/) teaches each pattern with
+  its measured result, recorded runs and a spaced-repetition quiz.
+
 Coding-agent harness engineering & evaluation (https://github.com/ljammula/pi-harness)
 - Harden and customize the Pi coding-agent harness for daily use: a pinned
   TypeScript contract test suite, a current-diff quality gate, project-scoped
@@ -152,6 +166,11 @@ PUBLIC REPOS
   takes a ticket and a spec, drives a coding agent through a sandboxed
   build-and-verify loop, and hands a human a reviewable pull request. Merge
   stays human by design. Go + Temporal, React console, MCP endpoint.
+- agent-approval-gate (https://github.com/ljammula/agent-approval-gate) -
+  Approval gate for AI agents: agents propose, a person approves, code re-checks
+  and acts. 22 agent design patterns, each measured with and without; the ones
+  that showed no gain are published too. Learn them at
+  https://ljammula.github.io/agentic-engineering/
 - pi-harness (https://github.com/ljammula/pi-harness) - Extensions, skills and
   prompts that harden the pi coding agent: contract tests, a diff quality gate,
   an external-effect guard, Docker containment.

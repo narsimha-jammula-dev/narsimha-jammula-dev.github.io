@@ -19,6 +19,7 @@ present anywhere on this site.
 ## Public repos
 
 - [buildgate](https://github.com/ljammula/buildgate)
+- [agent-approval-gate](https://github.com/ljammula/agent-approval-gate)
 - [pi-harness](https://github.com/ljammula/pi-harness)
 - [todo-kafka-service](https://github.com/ljammula/todo-kafka-service)
 - [my-mario](https://github.com/ljammula/my-mario)
