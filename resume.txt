@@ -12,8 +12,10 @@ shipping ML models into production, then 5+ years leading engineering teams
 while owning the architecture decisions -- data stores, event-driven systems on
 Kafka, API contracts, production incident response. In 2026, building and
 running agentic AI systems: buildgate, an open-source agent factory with a
-permanent human merge gate, plus coding-agent harness hardening, benchmarks, and
-local LLM infrastructure.
+permanent human merge gate; agent-approval-gate, an approval layer for agents
+acting inside a business; citation-checked legal research (RAG) over 38,000+
+court judgments; plus coding-agent harness hardening, benchmarks, and local LLM
+infrastructure.
 
 AI & AGENTIC ENGINEERING - RECENT WORK (2026)
 Independent, hands-on work run outside of core job responsibilities. Some
@@ -45,6 +47,25 @@ agent-approval-gate (https://github.com/ljammula/agent-approval-gate)
   (https://ljammula.github.io/agentic-engineering/) teaches each pattern with
   its measured result, recorded runs and a spaced-repetition quiz.
 
+Nyaysaathi
+- Built a legal-research RAG system over 38,848 Supreme Court and High Court
+  judgments (626,428 paragraphs): hybrid full-text and pgvector search, statute
+  expansion, authority ranking, and cross-encoder reranking.
+- Every answer cites a stored paragraph of a judgment or statute; a code
+  verifier (not the model) checks that each citation resolves and each quote
+  matches, regenerates once on failure, and declines out-of-scope or
+  outcome-prediction questions before any model call.
+- Runs as an invite-only lawyer workspace on Postgres with nightly encrypted
+  backups and a restore drill, CI on a self-hosted runner, and a 100-question
+  test set (trap, lawyer and citizen questions); preparing an advocate-led
+  pilot.
+
+call-memory
+- Built Mac and iPhone capture apps (Swift) that upload call audio to a home
+  server; the Mac Studio transcribes each call with Whisper large-v3, a
+  summarizer writes it into an Obsidian vault, and calls are searchable by
+  keyword or meaning from a CLI, Obsidian, or Claude via MCP.
+
 Coding-agent harness engineering & evaluation (https://github.com/ljammula/pi-harness)
 - Harden and customize the Pi coding-agent harness for daily use: a pinned
   TypeScript contract test suite, a current-diff quality gate, project-scoped
@@ -67,12 +88,16 @@ Local LLM infrastructure
   DGX Spark (GB10) two-host cluster (llama-swap behind a LiteLLM proxy,
   Tailscale remote access), then a consolidated Apple MLX stack on a Mac Studio
   M3 Ultra.
+- The local stack is buildgate's execution tier: Claude writes the spec and
+  tickets, a local Qwen model builds them unattended overnight, and Codex
+  reviews; 8 of 8 tickets reached an accepted pull request in the first
+  end-to-end proof.
 
 Personal multi-agent assistant (Hermes)
-- Operate a personal AI assistant built on distinct agent profiles -- a coding
-  agent, a research agent, and a Kanban-style orchestrator agent -- driven by
-  cron-scheduled prompts, including one that runs an ongoing product-idea
-  research pipeline end to end.
+- Built and ran (July-October 2026) a personal AI assistant on distinct agent
+  profiles -- a coding agent, a research agent, and a Kanban-style orchestrator
+  agent -- driven by cron-scheduled prompts, including one that ran a
+  product-idea research pipeline end to end.
 
 DayTrix & Personal Budget Simplifier
 - Design, build, and ship DayTrix from one Flutter codebase to web, iOS, and
@@ -85,11 +110,11 @@ DayTrix & Personal Budget Simplifier
   backend.
 
 Autonomous research agents
-- Operate a nightly automated financial-research pipeline (FinRobot-based)
+- Built and ran a nightly automated financial-research pipeline (FinRobot-based)
   covering 60 tickers and indices with automated retry/failure handling.
-- Maintain a running daily research log tracking agent-protocol developments --
-  Model Context Protocol (MCP) and Agent2Agent (A2A) -- kept continuously since
-  July 2026.
+- Kept a daily research log on agent-protocol developments -- Model Context
+  Protocol (MCP) and Agent2Agent (A2A) -- from July to October 2026, written by
+  a scheduled research agent.
 - Built an MCP server (Go + Python) exposing a task-management agent.
 
 PROFESSIONAL EXPERIENCE
@@ -98,6 +123,10 @@ Senior Engineering Manager | Shipt | Dallas, TX (Remote) | Jun 2022-Present
 - Lead a team of 8-11 engineers owning 10-12 asynchronous microservices and
   agents (Tier-0 services among them) for shopper efficiency and order
   fulfillment, with instrumentation, monitoring, and alerting built in
+- Own the team's interview pipeline; recruited 3 engineers over the last two
+  years
+- Coach and grow leads; promoted engineers from Associate Engineer to Engineer
+  and from Engineer to Senior Engineer
 - Evolved Shipt's fulfillment promise toward faster, more flexible delivery
   windows for customers
 - Built a human-in-the-loop agent that automates manual fulfillment
@@ -119,6 +148,7 @@ Senior Engineering Manager | Shipt | Dallas, TX (Remote) | Jun 2022-Present
 Software Engineering Manager | CareXM | Salt Lake City, UT | Dec 2020-Jun 2022
 - Managed full-stack development and QA teams, onsite and offshore, delivering
   web, mobile (Xamarin), and desktop applications
+- Hired and built the development and QA teams
 - Architected and led the migration of a .NET Framework MVC application to
   microservices and a single-page app on Azure
 - Set up CI/CD pipeline, ensured successful releases with proper observability &
@@ -158,8 +188,9 @@ JavaScript, PostgreSQL, Redis, Apache Kafka, Microservices, RESTful APIs, CI/CD,
 Machine Learning, Data Science, Engineering Leadership
 Also working with as of 2026: Agentic AI Systems, AI Coding Agents, Model
 Context Protocol (MCP), Agent2Agent Protocol (A2A), LLM Evaluation &
-Benchmarking, Temporal, Local LLM Inference (Apple MLX), Docker, TypeScript,
-Flutter, Firebase, Google Cloud Run
+Benchmarking, RAG (pgvector, hybrid search, reranking), Temporal, Local LLM
+Inference (Apple MLX), Docker, TypeScript, Flutter, Firebase, Google Cloud Run,
+Swift
 
 PUBLIC REPOS
 - buildgate (https://github.com/ljammula/buildgate) - Unattended agent factory:

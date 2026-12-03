@@ -6,7 +6,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Laxmi Narsimha Reddy Jammula — Hands-on Engineering Leader · Architecture &amp; Agentic AI</title>
-<meta name="description" content="Hands-on engineering leader with 14+ years building enterprise systems in Go, Java, C#, Python, and JavaScript: 8+ years as an engineer and data scientist shipping ML models into production, then 5+ years leading engineering teams while owning the architecture decisions — data stores, event-driven systems on Kafka, API contracts, production incident response. In 2026, building and running agentic AI systems: buildgate, an open-source agent factory with a permanent human merge gate, plus coding-agent harness hardening, benchmarks, and local LLM infrastructure.">
+<meta name="description" content="Hands-on engineering leader with 14+ years building enterprise systems in Go, Java, C#, Python, and JavaScript: 8+ years as an engineer and data scientist shipping ML models into production, then 5+ years leading engineering teams while owning the architecture decisions — data stores, event-driven systems on Kafka, API contracts, production incident response. In 2026, building and running agentic AI systems: buildgate, an open-source agent factory with a permanent human merge gate; agent-approval-gate, an approval layer for agents acting inside a business; citation-checked legal research (RAG) over 38,000+ court judgments; plus coding-agent harness hardening, benchmarks, and local LLM infrastructure.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://narsimha-jammula-dev.github.io/">
 <link rel="alternate" type="application/json" href="/resume.json" title="Machine-readable resume (JSON Resume)">
@@ -28,14 +28,14 @@
 {
   "@context": "https://schema.org",
   "@type": "ProfilePage",
-  "dateModified": "2026-12-01",
+  "dateModified": "2026-12-02",
   "mainEntity": {
     "@type": "Person",
     "name": "Laxmi Narsimha Reddy Jammula",
     "alternateName": "Narsimha",
     "email": "mailto:jlnarsimhareddy@gmail.com",
     "jobTitle": "Hands-on Engineering Leader · Architecture & Agentic AI",
-    "description": "Hands-on engineering leader with 14+ years building enterprise systems in Go, Java, C#, Python, and JavaScript: 8+ years as an engineer and data scientist shipping ML models into production, then 5+ years leading engineering teams while owning the architecture decisions — data stores, event-driven systems on Kafka, API contracts, production incident response. In 2026, building and running agentic AI systems: buildgate, an open-source agent factory with a permanent human merge gate, plus coding-agent harness hardening, benchmarks, and local LLM infrastructure.",
+    "description": "Hands-on engineering leader with 14+ years building enterprise systems in Go, Java, C#, Python, and JavaScript: 8+ years as an engineer and data scientist shipping ML models into production, then 5+ years leading engineering teams while owning the architecture decisions — data stores, event-driven systems on Kafka, API contracts, production incident response. In 2026, building and running agentic AI systems: buildgate, an open-source agent factory with a permanent human merge gate; agent-approval-gate, an approval layer for agents acting inside a business; citation-checked legal research (RAG) over 38,000+ court judgments; plus coding-agent harness hardening, benchmarks, and local LLM infrastructure.",
     "url": "https://narsimha-jammula-dev.github.io/",
     "sameAs": [
       "https://github.com/ljammula",
@@ -71,13 +71,15 @@
       "Model Context Protocol (MCP)",
       "Agent2Agent Protocol (A2A)",
       "LLM Evaluation & Benchmarking",
+      "RAG (pgvector, hybrid search, reranking)",
       "Temporal",
       "Local LLM Inference (Apple MLX)",
       "Docker",
       "TypeScript",
       "Flutter",
       "Firebase",
-      "Google Cloud Run"
+      "Google Cloud Run",
+      "Swift"
     ],
     "hasOccupation": [
       {
@@ -421,7 +423,7 @@
 
       <section id="summary">
         <h2>Summary</h2>
-        <p>Hands-on engineering leader with 14+ years building enterprise systems in Go, Java, C#, Python, and JavaScript: 8+ years as an engineer and data scientist shipping ML models into production, then 5+ years leading engineering teams while owning the architecture decisions — data stores, event-driven systems on Kafka, API contracts, production incident response. In 2026, building and running agentic AI systems: buildgate, an open-source agent factory with a permanent human merge gate, plus coding-agent harness hardening, benchmarks, and local LLM infrastructure.</p>
+        <p>Hands-on engineering leader with 14+ years building enterprise systems in Go, Java, C#, Python, and JavaScript: 8+ years as an engineer and data scientist shipping ML models into production, then 5+ years leading engineering teams while owning the architecture decisions — data stores, event-driven systems on Kafka, API contracts, production incident response. In 2026, building and running agentic AI systems: buildgate, an open-source agent factory with a permanent human merge gate; agent-approval-gate, an approval layer for agents acting inside a business; citation-checked legal research (RAG) over 38,000+ court judgments; plus coding-agent harness hardening, benchmarks, and local LLM infrastructure.</p>
       </section>
 
       <section id="agentic-work">
@@ -450,6 +452,24 @@
         </article>
 
         <article class="role">
+          <span class="role-tag">Grounded RAG</span>
+          <div class="role-head"><span class="role-title">Nyaysaathi</span></div>
+          <ul class="bullets">
+            <li>Built a legal-research RAG system over 38,848 Supreme Court and High Court judgments (626,428 paragraphs): hybrid full-text and pgvector search, statute expansion, authority ranking, and cross-encoder reranking.</li>
+            <li>Every answer cites a stored paragraph of a judgment or statute; a code verifier (not the model) checks that each citation resolves and each quote matches, regenerates once on failure, and declines out-of-scope or outcome-prediction questions before any model call.</li>
+            <li>Runs as an invite-only lawyer workspace on Postgres with nightly encrypted backups and a restore drill, CI on a self-hosted runner, and a 100-question test set (trap, lawyer and citizen questions); preparing an advocate-led pilot.</li>
+          </ul>
+        </article>
+
+        <article class="role">
+          <span class="role-tag">Local-first AI</span>
+          <div class="role-head"><span class="role-title">call-memory</span></div>
+          <ul class="bullets">
+            <li>Built Mac and iPhone capture apps (Swift) that upload call audio to a home server; the Mac Studio transcribes each call with Whisper large-v3, a summarizer writes it into an Obsidian vault, and calls are searchable by keyword or meaning from a CLI, Obsidian, or Claude via MCP.</li>
+          </ul>
+        </article>
+
+        <article class="role">
           <span class="role-tag">Harness engineering &amp; evaluation</span>
           <div class="role-head"><span class="role-title"><a href="https://github.com/ljammula/pi-harness">Coding-agent harness engineering &amp; evaluation</a></span></div>
           <ul class="bullets">
@@ -464,6 +484,7 @@
           <div class="role-head"><span class="role-title">Local LLM infrastructure</span></div>
           <ul class="bullets">
             <li>Operate multi-model local LLM inference serving code-generation, chat, web-search, and speech-to-text concurrently, with validated rollback procedures for every model swap — across two hardware generations: an NVIDIA DGX Spark (GB10) two-host cluster (llama-swap behind a LiteLLM proxy, Tailscale remote access), then a consolidated Apple MLX stack on a Mac Studio M3 Ultra.</li>
+            <li>The local stack is buildgate's execution tier: Claude writes the spec and tickets, a local Qwen model builds them unattended overnight, and Codex reviews; 8 of 8 tickets reached an accepted pull request in the first end-to-end proof.</li>
           </ul>
         </article>
 
@@ -471,7 +492,7 @@
           <span class="role-tag">Multi-agent systems</span>
           <div class="role-head"><span class="role-title">Personal multi-agent assistant (Hermes)</span></div>
           <ul class="bullets">
-            <li>Operate a personal AI assistant built on distinct agent profiles — a coding agent, a research agent, and a Kanban-style orchestrator agent — driven by cron-scheduled prompts, including one that runs an ongoing product-idea research pipeline end to end.</li>
+            <li>Built and ran (July–October 2026) a personal AI assistant on distinct agent profiles — a coding agent, a research agent, and a Kanban-style orchestrator agent — driven by cron-scheduled prompts, including one that ran a product-idea research pipeline end to end.</li>
           </ul>
         </article>
 
@@ -488,8 +509,8 @@
           <span class="role-tag">Automation</span>
           <div class="role-head"><span class="role-title">Autonomous research agents</span></div>
           <ul class="bullets">
-            <li>Operate a nightly automated financial-research pipeline (FinRobot-based) covering 60 tickers and indices with automated retry/failure handling.</li>
-            <li>Maintain a running daily research log tracking agent-protocol developments — Model Context Protocol (MCP) and Agent2Agent (A2A) — kept continuously since July 2026.</li>
+            <li>Built and ran a nightly automated financial-research pipeline (FinRobot-based) covering 60 tickers and indices with automated retry/failure handling.</li>
+            <li>Kept a daily research log on agent-protocol developments — Model Context Protocol (MCP) and Agent2Agent (A2A) — from July to October 2026, written by a scheduled research agent.</li>
             <li>Built an MCP server (Go + Python) exposing a task-management agent.</li>
           </ul>
         </article>
@@ -505,6 +526,8 @@
           </div>
           <ul class="bullets">
             <li>Lead a team of 8–11 engineers owning 10–12 asynchronous microservices and agents (Tier-0 services among them) for shopper efficiency and order fulfillment, with instrumentation, monitoring, and alerting built in</li>
+            <li>Own the team's interview pipeline; recruited 3 engineers over the last two years</li>
+            <li>Coach and grow leads; promoted engineers from Associate Engineer to Engineer and from Engineer to Senior Engineer</li>
             <li>Evolved Shipt's fulfillment promise toward faster, more flexible delivery windows for customers</li>
             <li>Built a human-in-the-loop agent that automates manual fulfillment interventions, cutting multi-day work to under an hour and improving fulfillment quality</li>
             <li>Built ask-agents that let Operations and Customer Support self-serve answers, replacing manual engineering troubleshooting with agent-driven diagnosis and saving engineering time</li>
@@ -522,6 +545,7 @@
           </div>
           <ul class="bullets">
             <li>Managed full-stack development and QA teams, onsite and offshore, delivering web, mobile (Xamarin), and desktop applications</li>
+            <li>Hired and built the development and QA teams</li>
             <li>Architected and led the migration of a .NET Framework MVC application to microservices and a single-page app on Azure</li>
             <li>Set up CI/CD pipeline, ensured successful releases with proper observability &amp; monitoring</li>
             <li>Pioneered integration test automation, established on-call support &amp; incident alerting</li>
@@ -604,7 +628,7 @@
         <h2>Skills</h2>
         <ul class="skills"><li>Software Architecture</li><li>Distributed Systems</li><li>Go</li><li>Python</li><li>Java</li><li>C#</li><li>JavaScript</li><li>PostgreSQL</li><li>Redis</li><li>Apache Kafka</li><li>Microservices</li><li>RESTful APIs</li><li>CI/CD</li><li>Machine Learning</li><li>Data Science</li><li>Engineering Leadership</li></ul>
         <p class="section-note" style="margin-top:1rem; margin-bottom:0.7rem;">Also working with as of 2026, evidenced by the work described in this resume:</p>
-        <ul class="skills secondary"><li>Agentic AI Systems</li><li>AI Coding Agents</li><li>Model Context Protocol (MCP)</li><li>Agent2Agent Protocol (A2A)</li><li>LLM Evaluation &amp; Benchmarking</li><li>Temporal</li><li>Local LLM Inference (Apple MLX)</li><li>Docker</li><li>TypeScript</li><li>Flutter</li><li>Firebase</li><li>Google Cloud Run</li></ul>
+        <ul class="skills secondary"><li>Agentic AI Systems</li><li>AI Coding Agents</li><li>Model Context Protocol (MCP)</li><li>Agent2Agent Protocol (A2A)</li><li>LLM Evaluation &amp; Benchmarking</li><li>RAG (pgvector, hybrid search, reranking)</li><li>Temporal</li><li>Local LLM Inference (Apple MLX)</li><li>Docker</li><li>TypeScript</li><li>Flutter</li><li>Firebase</li><li>Google Cloud Run</li><li>Swift</li></ul>
       </section>
 
       <section id="projects" class="projects">
@@ -647,7 +671,7 @@
   <footer class="no-print">
     <p>Every fact on this page is drawn from the author's own resume and git history. No hidden text, keyword stuffing, or instructions to automated readers are present anywhere on this site.</p>
     <p>Static HTML, no JavaScript, no external assets besides fonts. Built from
-    <a href="/resume.json">resume.json</a> on 2026-12-01.</p>
+    <a href="/resume.json">resume.json</a> on 2026-12-02.</p>
   </footer>
 </main>
 </body>

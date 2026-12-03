@@ -5,7 +5,7 @@
     "label": "Hands-on Engineering Leader · Architecture & Agentic AI",
     "email": "jlnarsimhareddy@gmail.com",
     "url": "https://narsimha-jammula-dev.github.io/",
-    "summary": "Hands-on engineering leader with 14+ years building enterprise systems in Go, Java, C#, Python, and JavaScript: 8+ years as an engineer and data scientist shipping ML models into production, then 5+ years leading engineering teams while owning the architecture decisions — data stores, event-driven systems on Kafka, API contracts, production incident response. In 2026, building and running agentic AI systems: buildgate, an open-source agent factory with a permanent human merge gate, plus coding-agent harness hardening, benchmarks, and local LLM infrastructure.",
+    "summary": "Hands-on engineering leader with 14+ years building enterprise systems in Go, Java, C#, Python, and JavaScript: 8+ years as an engineer and data scientist shipping ML models into production, then 5+ years leading engineering teams while owning the architecture decisions — data stores, event-driven systems on Kafka, API contracts, production incident response. In 2026, building and running agentic AI systems: buildgate, an open-source agent factory with a permanent human merge gate; agent-approval-gate, an approval layer for agents acting inside a business; citation-checked legal research (RAG) over 38,000+ court judgments; plus coding-agent harness hardening, benchmarks, and local LLM infrastructure.",
     "location": {
       "region": "Dallas, TX",
       "countryCode": "US"
@@ -32,6 +32,8 @@
       "startDate": "2022-06-01",
       "highlights": [
         "Lead a team of 8–11 engineers owning 10–12 asynchronous microservices and agents (Tier-0 services among them) for shopper efficiency and order fulfillment, with instrumentation, monitoring, and alerting built in",
+        "Own the team's interview pipeline; recruited 3 engineers over the last two years",
+        "Coach and grow leads; promoted engineers from Associate Engineer to Engineer and from Engineer to Senior Engineer",
         "Evolved Shipt's fulfillment promise toward faster, more flexible delivery windows for customers",
         "Built a human-in-the-loop agent that automates manual fulfillment interventions, cutting multi-day work to under an hour and improving fulfillment quality",
         "Built ask-agents that let Operations and Customer Support self-serve answers, replacing manual engineering troubleshooting with agent-driven diagnosis and saving engineering time",
@@ -49,6 +51,7 @@
       "endDate": "2022-06-01",
       "highlights": [
         "Managed full-stack development and QA teams, onsite and offshore, delivering web, mobile (Xamarin), and desktop applications",
+        "Hired and built the development and QA teams",
         "Architected and led the migration of a .NET Framework MVC application to microservices and a single-page app on Azure",
         "Set up CI/CD pipeline, ensured successful releases with proper observability & monitoring",
         "Pioneered integration test automation, established on-call support & incident alerting"
@@ -148,6 +151,30 @@
       "x-repo": { "name": "agent-approval-gate", "url": "https://github.com/ljammula/agent-approval-gate", "summary": "Approval gate for AI agents: agents propose, a person approves, code re-checks and acts. 22 agent design patterns, each measured with and without; the ones that showed no gain are published too. Learn them at https://ljammula.github.io/agentic-engineering/" }
     },
     {
+      "name": "Nyaysaathi",
+      "description": "Grounded legal research and drafting for Indian matrimonial criminal law, where code checks every citation before a lawyer sees it.",
+      "highlights": [
+        "Built a legal-research RAG system over 38,848 Supreme Court and High Court judgments (626,428 paragraphs): hybrid full-text and pgvector search, statute expansion, authority ranking, and cross-encoder reranking.",
+        "Every answer cites a stored paragraph of a judgment or statute; a code verifier (not the model) checks that each citation resolves and each quote matches, regenerates once on failure, and declines out-of-scope or outcome-prediction questions before any model call.",
+        "Runs as an invite-only lawyer workspace on Postgres with nightly encrypted backups and a restore drill, CI on a self-hosted runner, and a 100-question test set (trap, lawyer and citizen questions); preparing an advocate-led pilot."
+      ],
+      "keywords": ["RAG", "pgvector", "PostgreSQL", "Go", "LLM Evaluation", "Temporal"],
+      "roles": ["Sole developer"],
+      "type": "application",
+      "x-section": "Grounded RAG"
+    },
+    {
+      "name": "call-memory",
+      "description": "Private, local-first memory for calls and meetings.",
+      "highlights": [
+        "Built Mac and iPhone capture apps (Swift) that upload call audio to a home server; the Mac Studio transcribes each call with Whisper large-v3, a summarizer writes it into an Obsidian vault, and calls are searchable by keyword or meaning from a CLI, Obsidian, or Claude via MCP."
+      ],
+      "keywords": ["Swift", "Whisper", "MCP", "Python", "Local-first"],
+      "roles": ["Sole developer"],
+      "type": "application",
+      "x-section": "Local-first AI"
+    },
+    {
       "name": "Coding-agent harness engineering & evaluation",
       "description": "Harness hardening for the pi coding agent, and controlled benchmarks of four agent harnesses.",
       "highlights": [
@@ -166,7 +193,8 @@
       "name": "Local LLM infrastructure",
       "description": "Multi-model local LLM inference across two hardware generations.",
       "highlights": [
-        "Operate multi-model local LLM inference serving code-generation, chat, web-search, and speech-to-text concurrently, with validated rollback procedures for every model swap — across two hardware generations: an NVIDIA DGX Spark (GB10) two-host cluster (llama-swap behind a LiteLLM proxy, Tailscale remote access), then a consolidated Apple MLX stack on a Mac Studio M3 Ultra."
+        "Operate multi-model local LLM inference serving code-generation, chat, web-search, and speech-to-text concurrently, with validated rollback procedures for every model swap — across two hardware generations: an NVIDIA DGX Spark (GB10) two-host cluster (llama-swap behind a LiteLLM proxy, Tailscale remote access), then a consolidated Apple MLX stack on a Mac Studio M3 Ultra.",
+        "The local stack is buildgate's execution tier: Claude writes the spec and tickets, a local Qwen model builds them unattended overnight, and Codex reviews; 8 of 8 tickets reached an accepted pull request in the first end-to-end proof."
       ],
       "keywords": ["Apple MLX", "Local LLM Inference", "Infrastructure"],
       "roles": ["Sole developer"],
@@ -177,7 +205,7 @@
       "name": "Personal multi-agent assistant (Hermes)",
       "description": "A personal AI assistant built on distinct agent profiles, driven by scheduled prompts.",
       "highlights": [
-        "Operate a personal AI assistant built on distinct agent profiles — a coding agent, a research agent, and a Kanban-style orchestrator agent — driven by cron-scheduled prompts, including one that runs an ongoing product-idea research pipeline end to end."
+        "Built and ran (July–October 2026) a personal AI assistant on distinct agent profiles — a coding agent, a research agent, and a Kanban-style orchestrator agent — driven by cron-scheduled prompts, including one that ran a product-idea research pipeline end to end."
       ],
       "keywords": ["Agentic AI", "Multi-agent Systems", "Automation"],
       "type": "application",
@@ -199,8 +227,8 @@
       "name": "Autonomous research agents",
       "description": "A nightly financial-research pipeline and a daily agent-protocol research log.",
       "highlights": [
-        "Operate a nightly automated financial-research pipeline (FinRobot-based) covering 60 tickers and indices with automated retry/failure handling.",
-        "Maintain a running daily research log tracking agent-protocol developments — Model Context Protocol (MCP) and Agent2Agent (A2A) — kept continuously since July 2026.",
+        "Built and ran a nightly automated financial-research pipeline (FinRobot-based) covering 60 tickers and indices with automated retry/failure handling.",
+        "Kept a daily research log on agent-protocol developments — Model Context Protocol (MCP) and Agent2Agent (A2A) — from July to October 2026, written by a scheduled research agent.",
         "Built an MCP server (Go + Python) exposing a task-management agent."
       ],
       "startDate": "2026-07-10",
@@ -240,12 +268,12 @@
     },
     {
       "name": "Also working with as of 2026",
-      "keywords": ["Agentic AI Systems", "AI Coding Agents", "Model Context Protocol (MCP)", "Agent2Agent Protocol (A2A)", "LLM Evaluation & Benchmarking", "Temporal", "Local LLM Inference (Apple MLX)", "Docker", "TypeScript", "Flutter", "Firebase", "Google Cloud Run"]
+      "keywords": ["Agentic AI Systems", "AI Coding Agents", "Model Context Protocol (MCP)", "Agent2Agent Protocol (A2A)", "LLM Evaluation & Benchmarking", "RAG (pgvector, hybrid search, reranking)", "Temporal", "Local LLM Inference (Apple MLX)", "Docker", "TypeScript", "Flutter", "Firebase", "Google Cloud Run", "Swift"]
     }
   ],
   "meta": {
     "canonical": "https://narsimha-jammula-dev.github.io/resume.json",
-    "version": "v2.0.0",
-    "lastModified": "2026-12-01"
+    "version": "v2.1.0",
+    "lastModified": "2026-12-02"
   }
 }
