@@ -19,7 +19,8 @@ python3 build.py --check   # exit 1 if a committed file is out of date with resu
 ```
 
 Fields starting `x-` in `resume.json` hold page-only text (hero line, stats,
-section tags, repo cards); JSON Resume allows extra fields.
+section tags, the problem-titled portfolio cards in `basics.x-cards`, and the
+public-repo list in each project's `x-repo`); JSON Resume allows extra fields.
 
 All facts are sourced from the author's own resume. No hidden text or
 instructions aimed at automated screeners are present anywhere in this repo.

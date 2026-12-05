@@ -69,6 +69,34 @@ def html_bullets(items, indent="          "):
     return f'{indent}<ul class="bullets">\n{lis}{indent}</ul>\n'
 
 
+def card_groups(cards):
+    """Group cards by their "group" field, keeping first-seen order."""
+    groups = {}
+    for c in cards:
+        groups.setdefault(c["group"], []).append(c)
+    return groups.items()
+
+
+def html_cards(r):
+    """The portfolio: one problem-titled card per piece of work, grouped by what the reader wants to do."""
+    out = ['      <section id="portfolio" class="portfolio no-print">\n'
+           '        <h2>What my work solves</h2>\n']
+    for group, cards in card_groups(r["basics"]["x-cards"]):
+        out.append(f'        <h3 class="card-group">{e(group)}</h3>\n        <div class="cards">\n')
+        for c in cards:
+            links = " ".join(f'<a class="card-link" href="{html.escape(l["url"])}">{e(l["label"])}</a>'
+                             for l in c["links"])
+            out.append(f"""          <article class="card">
+            <h4>{e(c["title"])}</h4>
+            <p>{e(c["line"])}</p>
+            <p class="card-links">{links}</p>
+          </article>
+""")
+        out.append("        </div>\n")
+    out.append("      </section>\n")
+    return "".join(out)
+
+
 def html_body(r):
     b = r["basics"]
     contact = [f'<a href="mailto:{b["email"]}">{e(b["email"])}</a>']
@@ -91,6 +119,7 @@ def html_body(r):
     </div>
   </header>
 
+{html_cards(r)}
   <div class="layout">
     <div class="col-main">
 
@@ -102,7 +131,7 @@ def html_body(r):
       <section id="agentic-work">
         <h2>AI &amp; Agentic Engineering — Recent Work (2026)</h2>
         <p class="section-note">Independent, hands-on work run outside of core job responsibilities.
-          Some underlying repositories are private; the public ones are listed under Public repos.</p>
+          Some underlying repositories are private; public ones are linked from their titles.</p>
 """]
     for p in r["projects"]:
         if "x-section" not in p:
@@ -157,7 +186,7 @@ def html_body(r):
         <ul class="skills secondary">{chips(extra["keywords"])}</ul>
       </section>
 
-      <section id="projects" class="projects">
+      <section id="projects" class="projects print-only">
         <h2>Public repos</h2>
 {repos}      </section>
 
@@ -276,6 +305,9 @@ def build_llms(r):
         f"- [Resume (JSON Resume format)]({SITE}/resume.json): structured, machine-readable resume data; the source every other form is built from.",
         f"- [Resume (plain text)]({SITE}/resume.txt): flattened plain-text resume.",
         f"- [Resume (PDF)]({SITE}/resume.pdf): downloadable PDF.", "",
+        "## What my work solves", "",
+        *[f'- {ascii_text(c["title"])}: {ascii_text(c["line"])} '
+          + ", ".join(f'[{l["label"]}]({l["url"]})' for l in c["links"]) for c in b["x-cards"]], "",
         "## Public repos", "",
         *[f'- [{p["x-repo"]["name"]}]({p["x-repo"]["url"]})' for p in r["projects"] if "x-repo" in p], "",
         "## Contact", "",

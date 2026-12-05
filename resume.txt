@@ -44,8 +44,9 @@ agent-approval-gate (https://github.com/ljammula/agent-approval-gate)
   and 4 with no gain, all published.
 - Seeded red team, an A2A inbox for outside agents, OpenTelemetry tracing and an
   approval console; a public learning site
-  (https://ljammula.github.io/agentic-engineering/) teaches each pattern with
-  its measured result, recorded runs and a spaced-repetition quiz.
+  (https://ljammula.github.io/agentic-engineering/) teaches 41 agent patterns
+  (34 runnable, 8 measured with and without), each with recorded runs and a
+  spaced-repetition quiz.
 
 Nyaysaathi
 - Built a legal-research RAG system over 38,848 Supreme Court and High Court
@@ -80,6 +81,20 @@ Coding-agent harness engineering & evaluation (https://github.com/ljammula/pi-ha
   undocumented greedy decoding) that flipped a replicated coding-benchmark
   result from 0/4 to 4/4, and built supporting evaluation tooling (stall
   detection, wall-clock budget nudging) used in later runs.
+- Built agentic-engineering-starter
+  (https://github.com/ljammula/agentic-engineering-starter): a frozen Go + React
+  app and 20 coding tasks with hidden tests, run by a coding agent without and
+  with each engineering practice; guarding external effects took outward actions
+  from 8 to 0 over 9 seeded tasks.
+
+software-design-patterns (https://github.com/ljammula/software-design-patterns)
+- Built 48 data-system design patterns (write-ahead logs, LSM trees, quorums,
+  fencing tokens, change data capture, two-phase commit and more) as seeded Go
+  simulations, each built from its original public paper and run without and
+  with the pattern against 30 seeded faults.
+- Every run is byte-for-byte deterministic and checked in CI; a static learning
+  site (https://ljammula.github.io/software-design-patterns/) asks before it
+  tells, with a recorded trace behind each diagram.
 
 Local LLM infrastructure
 - Operate multi-model local LLM inference serving code-generation, chat,
@@ -205,10 +220,21 @@ PUBLIC REPOS
 - pi-harness (https://github.com/ljammula/pi-harness) - Extensions, skills and
   prompts that harden the pi coding agent: contract tests, a diff quality gate,
   an external-effect guard, Docker containment.
+- software-design-patterns
+  (https://github.com/ljammula/software-design-patterns) - 48 data-system design
+  patterns as deterministic Go simulations, each run without and with the
+  pattern against 30 seeded faults. Learn them at
+  https://ljammula.github.io/software-design-patterns/
+- agentic-engineering (https://github.com/ljammula/agentic-engineering) -
+  Learning site for 41 agent design patterns (34 runnable, 8 measured with and
+  without) and 8 practices for engineering with coding agents:
+  https://ljammula.github.io/agentic-engineering/
+- agentic-engineering-starter
+  (https://github.com/ljammula/agentic-engineering-starter) - A frozen app and
+  20 coding tasks with hidden tests, run by a coding agent without and with each
+  engineering practice.
 - todo-kafka-service (https://github.com/ljammula/todo-kafka-service) - Go API
   whose writes flow through Kafka into Postgres, with Redis for caching and
   idempotency keys; idempotent consumers and redelivery on failure.
-- my-mario (https://github.com/ljammula/my-mario) - A Super Mario-style browser
-  game, live on GitHub Pages at https://ljammula.github.io/my-mario/.
 
 Machine-readable versions: https://narsimha-jammula-dev.github.io/resume.json (JSON Resume), https://narsimha-jammula-dev.github.io/resume.pdf

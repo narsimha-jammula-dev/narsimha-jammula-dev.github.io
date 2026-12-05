@@ -16,13 +16,24 @@ present anywhere on this site.
 - [Resume (plain text)](https://narsimha-jammula-dev.github.io/resume.txt): flattened plain-text resume.
 - [Resume (PDF)](https://narsimha-jammula-dev.github.io/resume.pdf): downloadable PDF.
 
+## What my work solves
+
+- Turn a ticket into a reviewable pull request, unattended: buildgate: a coding agent builds in a sandbox with no network, the factory checks the evidence, and a person merges. On 20 benchmark runs it matched bare Codex within noise (17 vs 19 passed) with zero interventions. [Take the tour](https://ljammula.github.io/buildgate/), [See the evidence](https://github.com/ljammula/buildgate#why), [Code](https://github.com/ljammula/buildgate)
+- Know which coding-agent practices actually pay: agentic-engineering-starter: 20 coding tasks with hidden tests, run without and with each practice. Guarding external effects took a coding agent's outward actions from 8 to 0 (9 seeded tasks, one run each). [Do it yourself](https://github.com/ljammula/agentic-engineering-starter/tree/main/practices), [See the evidence](https://github.com/ljammula/agentic-engineering-starter/tree/main/results), [Code](https://github.com/ljammula/agentic-engineering-starter)
+- Copy a working agent setup: agent-configs: the instructions and skills I run Claude Code, Codex and Copilot with, plus a harness evaluation. [See the results](https://ljammula.github.io/agent-configs/), [Code](https://github.com/ljammula/agent-configs)
+- Let an agent act without handing it the keys: agent-approval-gate: agents propose, a person approves, code re-checks the current state before acting, and a ledger keeps every decision. Patterns that showed no gain are published too. [Learn the patterns](https://ljammula.github.io/agentic-engineering/), [Code](https://github.com/ljammula/agent-approval-gate)
+- See which agent patterns pay, and which don't: agentic-engineering: 41 agent design patterns, 34 runnable and 8 measured with and without, each with a self-quiz. [Open the site](https://ljammula.github.io/agentic-engineering/), [Code](https://github.com/ljammula/agentic-engineering)
+- Break a database, then fix it with the pattern: software-design-patterns: 48 data-system patterns as deterministic Go simulations, each run without and with the pattern against 30 seeded faults. [Open the site](https://ljammula.github.io/software-design-patterns/), [Code](https://github.com/ljammula/software-design-patterns)
+
 ## Public repos
 
 - [buildgate](https://github.com/ljammula/buildgate)
 - [agent-approval-gate](https://github.com/ljammula/agent-approval-gate)
 - [pi-harness](https://github.com/ljammula/pi-harness)
+- [software-design-patterns](https://github.com/ljammula/software-design-patterns)
+- [agentic-engineering](https://github.com/ljammula/agentic-engineering)
+- [agentic-engineering-starter](https://github.com/ljammula/agentic-engineering-starter)
 - [todo-kafka-service](https://github.com/ljammula/todo-kafka-service)
-- [my-mario](https://github.com/ljammula/my-mario)
 
 ## Contact
 

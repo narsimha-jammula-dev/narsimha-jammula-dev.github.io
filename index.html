@@ -28,7 +28,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ProfilePage",
-  "dateModified": "2026-12-02",
+  "dateModified": "2026-12-05",
   "mainEntity": {
     "@type": "Person",
     "name": "Laxmi Narsimha Reddy Jammula",
@@ -217,11 +217,7 @@
   }
   @media (prefers-reduced-motion: reduce) {
     header.hero { animation: none; }
-    .no-print { display: none; }
-    html { font-size: 82%; }
-    @page { margin: 12mm 14mm; }
-    li, .stat, .role-head { break-inside: avoid; }
-    h2, .role-tag, .role-head, .section-note { break-after: avoid; }
+    .card { transition: none; }
   }
   @keyframes rise {
     from { opacity: 0; transform: translateY(6px); }
@@ -372,6 +368,51 @@
   .projects h3 { font-size: 0.98rem; margin: 0 0 0.2rem; font-weight: 600; }
   .projects p { margin: 0; color: var(--muted); font-size: 0.92rem; }
 
+  /* ---------- Portfolio cards ---------- */
+  .portfolio { margin-top: 2.75rem; }
+  .card-group {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin: 1.6rem 0 0.8rem;
+  }
+  .card-group:first-of-type { margin-top: 0; }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+    gap: 1rem;
+  }
+  .card {
+    display: flex;
+    flex-direction: column;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 1.1rem 1.2rem 1rem;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .card h4 { font-size: 1.02rem; line-height: 1.35; margin: 0 0 0.45rem; }
+  .card p { margin: 0 0 0.9rem; color: var(--muted); font-size: 0.9rem; }
+  .card .card-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin: auto 0 0;
+  }
+  .card-link {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    text-decoration: none;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+    border-radius: 4px;
+    padding: 0.25rem 0.6rem;
+  }
+  .card-link:hover { border-color: var(--accent); }
+  .print-only { display: none; }
+
   footer {
     margin-top: 3.5rem;
     padding-top: 1.4rem;
@@ -391,6 +432,7 @@
     .stat:hover { transform: none; background: var(--panel); }
     header.hero { animation: none; }
     .no-print { display: none; }
+    .print-only { display: block; }
     html { font-size: 82%; }
     @page { margin: 12mm 14mm; }
     li, .stat, .role-head { break-inside: avoid; }
@@ -418,6 +460,49 @@
     </div>
   </header>
 
+      <section id="portfolio" class="portfolio no-print">
+        <h2>What my work solves</h2>
+        <h3 class="card-group">Ship code with coding agents</h3>
+        <div class="cards">
+          <article class="card">
+            <h4>Turn a ticket into a reviewable pull request, unattended</h4>
+            <p>buildgate: a coding agent builds in a sandbox with no network, the factory checks the evidence, and a person merges. On 20 benchmark runs it matched bare Codex within noise (17 vs 19 passed) with zero interventions.</p>
+            <p class="card-links"><a class="card-link" href="https://ljammula.github.io/buildgate/">Take the tour</a> <a class="card-link" href="https://github.com/ljammula/buildgate#why">See the evidence</a> <a class="card-link" href="https://github.com/ljammula/buildgate">Code</a></p>
+          </article>
+          <article class="card">
+            <h4>Know which coding-agent practices actually pay</h4>
+            <p>agentic-engineering-starter: 20 coding tasks with hidden tests, run without and with each practice. Guarding external effects took a coding agent's outward actions from 8 to 0 (9 seeded tasks, one run each).</p>
+            <p class="card-links"><a class="card-link" href="https://github.com/ljammula/agentic-engineering-starter/tree/main/practices">Do it yourself</a> <a class="card-link" href="https://github.com/ljammula/agentic-engineering-starter/tree/main/results">See the evidence</a> <a class="card-link" href="https://github.com/ljammula/agentic-engineering-starter">Code</a></p>
+          </article>
+          <article class="card">
+            <h4>Copy a working agent setup</h4>
+            <p>agent-configs: the instructions and skills I run Claude Code, Codex and Copilot with, plus a harness evaluation.</p>
+            <p class="card-links"><a class="card-link" href="https://ljammula.github.io/agent-configs/">See the results</a> <a class="card-link" href="https://github.com/ljammula/agent-configs">Code</a></p>
+          </article>
+        </div>
+        <h3 class="card-group">Let agents act in a business</h3>
+        <div class="cards">
+          <article class="card">
+            <h4>Let an agent act without handing it the keys</h4>
+            <p>agent-approval-gate: agents propose, a person approves, code re-checks the current state before acting, and a ledger keeps every decision. Patterns that showed no gain are published too.</p>
+            <p class="card-links"><a class="card-link" href="https://ljammula.github.io/agentic-engineering/">Learn the patterns</a> <a class="card-link" href="https://github.com/ljammula/agent-approval-gate">Code</a></p>
+          </article>
+        </div>
+        <h3 class="card-group">Learn the patterns</h3>
+        <div class="cards">
+          <article class="card">
+            <h4>See which agent patterns pay, and which don't</h4>
+            <p>agentic-engineering: 41 agent design patterns, 34 runnable and 8 measured with and without, each with a self-quiz.</p>
+            <p class="card-links"><a class="card-link" href="https://ljammula.github.io/agentic-engineering/">Open the site</a> <a class="card-link" href="https://github.com/ljammula/agentic-engineering">Code</a></p>
+          </article>
+          <article class="card">
+            <h4>Break a database, then fix it with the pattern</h4>
+            <p>software-design-patterns: 48 data-system patterns as deterministic Go simulations, each run without and with the pattern against 30 seeded faults.</p>
+            <p class="card-links"><a class="card-link" href="https://ljammula.github.io/software-design-patterns/">Open the site</a> <a class="card-link" href="https://github.com/ljammula/software-design-patterns">Code</a></p>
+          </article>
+        </div>
+      </section>
+
   <div class="layout">
     <div class="col-main">
 
@@ -429,7 +514,7 @@
       <section id="agentic-work">
         <h2>AI &amp; Agentic Engineering — Recent Work (2026)</h2>
         <p class="section-note">Independent, hands-on work run outside of core job responsibilities.
-          Some underlying repositories are private; the public ones are listed under Public repos.</p>
+          Some underlying repositories are private; public ones are linked from their titles.</p>
 
         <article class="role">
           <span class="role-tag">Agent platform</span>
@@ -447,7 +532,7 @@
           <ul class="bullets">
             <li>Built agent-approval-gate, an open-source approval layer: agents propose actions, a person approves, and code re-checks current state before anything executes. Default deny, one pending proposal per subject, every decision kept in a ledger.</li>
             <li>Implemented 22 agent design patterns (Gulli's Agentic Design Patterns plus Anthropic's Building effective agents), each switchable off by name; measured 10 of them live with and without the pattern on the same tasks: 5 wins, 1 tie and 4 with no gain, all published.</li>
-            <li>Seeded red team, an A2A inbox for outside agents, OpenTelemetry tracing and an approval console; a public learning site (<a href="https://ljammula.github.io/agentic-engineering/">ljammula.github.io/agentic-engineering</a>) teaches each pattern with its measured result, recorded runs and a spaced-repetition quiz.</li>
+            <li>Seeded red team, an A2A inbox for outside agents, OpenTelemetry tracing and an approval console; a public learning site (<a href="https://ljammula.github.io/agentic-engineering/">ljammula.github.io/agentic-engineering</a>) teaches 41 agent patterns (34 runnable, 8 measured with and without), each with recorded runs and a spaced-repetition quiz.</li>
           </ul>
         </article>
 
@@ -476,6 +561,16 @@
             <li>Harden and customize the Pi coding-agent harness for daily use: a pinned TypeScript contract test suite, a current-diff quality gate, project-scoped configuration overlays, stack-aware routing, an external-effect guard, symlink-safe path checks, versioned trace records, and a Docker containment profile.</li>
             <li>Design and run controlled agentic-coding benchmarks (Harbor framework, blinded model-based review, replicated trials) comparing four agent harnesses — Claude Code, Codex CLI, Copilot CLI, and Pi — across Go and Flutter/Dart tasks; also evaluates OpenClaw as a fifth.</li>
             <li>Diagnosed a decoding-configuration regression (disabled reasoning, undocumented greedy decoding) that flipped a replicated coding-benchmark result from 0/4 to 4/4, and built supporting evaluation tooling (stall detection, wall-clock budget nudging) used in later runs.</li>
+            <li>Built agentic-engineering-starter (<a href="https://github.com/ljammula/agentic-engineering-starter">github.com/ljammula/agentic-engineering-starter</a>): a frozen Go + React app and 20 coding tasks with hidden tests, run by a coding agent without and with each engineering practice; guarding external effects took outward actions from 8 to 0 over 9 seeded tasks.</li>
+          </ul>
+        </article>
+
+        <article class="role">
+          <span class="role-tag">Data-system design</span>
+          <div class="role-head"><span class="role-title"><a href="https://github.com/ljammula/software-design-patterns">software-design-patterns</a></span></div>
+          <ul class="bullets">
+            <li>Built 48 data-system design patterns (write-ahead logs, LSM trees, quorums, fencing tokens, change data capture, two-phase commit and more) as seeded Go simulations, each built from its original public paper and run without and with the pattern against 30 seeded faults.</li>
+            <li>Every run is byte-for-byte deterministic and checked in CI; a static learning site (<a href="https://ljammula.github.io/software-design-patterns/">ljammula.github.io/software-design-patterns</a>) asks before it tells, with a recorded trace behind each diagram.</li>
           </ul>
         </article>
 
@@ -631,7 +726,7 @@
         <ul class="skills secondary"><li>Agentic AI Systems</li><li>AI Coding Agents</li><li>Model Context Protocol (MCP)</li><li>Agent2Agent Protocol (A2A)</li><li>LLM Evaluation &amp; Benchmarking</li><li>RAG (pgvector, hybrid search, reranking)</li><li>Temporal</li><li>Local LLM Inference (Apple MLX)</li><li>Docker</li><li>TypeScript</li><li>Flutter</li><li>Firebase</li><li>Google Cloud Run</li><li>Swift</li></ul>
       </section>
 
-      <section id="projects" class="projects">
+      <section id="projects" class="projects print-only">
         <h2>Public repos</h2>
         <article>
           <h3><a href="https://github.com/ljammula/buildgate">buildgate</a></h3>
@@ -646,12 +741,20 @@
           <p>Extensions, skills and prompts that harden the pi coding agent: contract tests, a diff quality gate, an external-effect guard, Docker containment.</p>
         </article>
         <article>
-          <h3><a href="https://github.com/ljammula/todo-kafka-service">todo-kafka-service</a></h3>
-          <p>Go API whose writes flow through Kafka into Postgres, with Redis for caching and idempotency keys; idempotent consumers and redelivery on failure.</p>
+          <h3><a href="https://github.com/ljammula/software-design-patterns">software-design-patterns</a></h3>
+          <p>48 data-system design patterns as deterministic Go simulations, each run without and with the pattern against 30 seeded faults. Learn them at <a href="https://ljammula.github.io/software-design-patterns/">ljammula.github.io/software-design-patterns</a></p>
         </article>
         <article>
-          <h3><a href="https://github.com/ljammula/my-mario">my-mario</a></h3>
-          <p>A Super Mario–style browser game, live on GitHub Pages at <a href="https://ljammula.github.io/my-mario/">ljammula.github.io/my-mario</a>.</p>
+          <h3><a href="https://github.com/ljammula/agentic-engineering">agentic-engineering</a></h3>
+          <p>Learning site for 41 agent design patterns (34 runnable, 8 measured with and without) and 8 practices for engineering with coding agents: <a href="https://ljammula.github.io/agentic-engineering/">ljammula.github.io/agentic-engineering</a></p>
+        </article>
+        <article>
+          <h3><a href="https://github.com/ljammula/agentic-engineering-starter">agentic-engineering-starter</a></h3>
+          <p>A frozen app and 20 coding tasks with hidden tests, run by a coding agent without and with each engineering practice.</p>
+        </article>
+        <article>
+          <h3><a href="https://github.com/ljammula/todo-kafka-service">todo-kafka-service</a></h3>
+          <p>Go API whose writes flow through Kafka into Postgres, with Redis for caching and idempotency keys; idempotent consumers and redelivery on failure.</p>
         </article>
       </section>
 
@@ -671,7 +774,7 @@
   <footer class="no-print">
     <p>Every fact on this page is drawn from the author's own resume and git history. No hidden text, keyword stuffing, or instructions to automated readers are present anywhere on this site.</p>
     <p>Static HTML, no JavaScript, no external assets besides fonts. Built from
-    <a href="/resume.json">resume.json</a> on 2026-12-02.</p>
+    <a href="/resume.json">resume.json</a> on 2026-12-05.</p>
   </footer>
 </main>
 </body>

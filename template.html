@@ -86,11 +86,7 @@
   }
   @media (prefers-reduced-motion: reduce) {
     header.hero { animation: none; }
-    .no-print { display: none; }
-    html { font-size: 82%; }
-    @page { margin: 12mm 14mm; }
-    li, .stat, .role-head { break-inside: avoid; }
-    h2, .role-tag, .role-head, .section-note { break-after: avoid; }
+    .card { transition: none; }
   }
   @keyframes rise {
     from { opacity: 0; transform: translateY(6px); }
@@ -241,6 +237,51 @@
   .projects h3 { font-size: 0.98rem; margin: 0 0 0.2rem; font-weight: 600; }
   .projects p { margin: 0; color: var(--muted); font-size: 0.92rem; }
 
+  /* ---------- Portfolio cards ---------- */
+  .portfolio { margin-top: 2.75rem; }
+  .card-group {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin: 1.6rem 0 0.8rem;
+  }
+  .card-group:first-of-type { margin-top: 0; }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+    gap: 1rem;
+  }
+  .card {
+    display: flex;
+    flex-direction: column;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 1.1rem 1.2rem 1rem;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .card h4 { font-size: 1.02rem; line-height: 1.35; margin: 0 0 0.45rem; }
+  .card p { margin: 0 0 0.9rem; color: var(--muted); font-size: 0.9rem; }
+  .card .card-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin: auto 0 0;
+  }
+  .card-link {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    text-decoration: none;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+    border-radius: 4px;
+    padding: 0.25rem 0.6rem;
+  }
+  .card-link:hover { border-color: var(--accent); }
+  .print-only { display: none; }
+
   footer {
     margin-top: 3.5rem;
     padding-top: 1.4rem;
@@ -260,6 +301,7 @@
     .stat:hover { transform: none; background: var(--panel); }
     header.hero { animation: none; }
     .no-print { display: none; }
+    .print-only { display: block; }
     html { font-size: 82%; }
     @page { margin: 12mm 14mm; }
     li, .stat, .role-head { break-inside: avoid; }

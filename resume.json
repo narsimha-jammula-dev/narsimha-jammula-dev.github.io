@@ -22,6 +22,64 @@
       { "value": "14+ yrs", "label": "software engineering, 8+ of them hands-on before managing" },
       { "value": "8–11", "label": "engineers led, owning 10–12 microservices and agents" },
       { "value": "4", "label": "agent harnesses benchmarked head-to-head" }
+    ],
+    "x-cards": [
+      {
+        "group": "Ship code with coding agents",
+        "title": "Turn a ticket into a reviewable pull request, unattended",
+        "line": "buildgate: a coding agent builds in a sandbox with no network, the factory checks the evidence, and a person merges. On 20 benchmark runs it matched bare Codex within noise (17 vs 19 passed) with zero interventions.",
+        "links": [
+          { "label": "Take the tour", "url": "https://ljammula.github.io/buildgate/" },
+          { "label": "See the evidence", "url": "https://github.com/ljammula/buildgate#why" },
+          { "label": "Code", "url": "https://github.com/ljammula/buildgate" }
+        ]
+      },
+      {
+        "group": "Ship code with coding agents",
+        "title": "Know which coding-agent practices actually pay",
+        "line": "agentic-engineering-starter: 20 coding tasks with hidden tests, run without and with each practice. Guarding external effects took a coding agent's outward actions from 8 to 0 (9 seeded tasks, one run each).",
+        "links": [
+          { "label": "Do it yourself", "url": "https://github.com/ljammula/agentic-engineering-starter/tree/main/practices" },
+          { "label": "See the evidence", "url": "https://github.com/ljammula/agentic-engineering-starter/tree/main/results" },
+          { "label": "Code", "url": "https://github.com/ljammula/agentic-engineering-starter" }
+        ]
+      },
+      {
+        "group": "Ship code with coding agents",
+        "title": "Copy a working agent setup",
+        "line": "agent-configs: the instructions and skills I run Claude Code, Codex and Copilot with, plus a harness evaluation.",
+        "links": [
+          { "label": "See the results", "url": "https://ljammula.github.io/agent-configs/" },
+          { "label": "Code", "url": "https://github.com/ljammula/agent-configs" }
+        ]
+      },
+      {
+        "group": "Let agents act in a business",
+        "title": "Let an agent act without handing it the keys",
+        "line": "agent-approval-gate: agents propose, a person approves, code re-checks the current state before acting, and a ledger keeps every decision. Patterns that showed no gain are published too.",
+        "links": [
+          { "label": "Learn the patterns", "url": "https://ljammula.github.io/agentic-engineering/" },
+          { "label": "Code", "url": "https://github.com/ljammula/agent-approval-gate" }
+        ]
+      },
+      {
+        "group": "Learn the patterns",
+        "title": "See which agent patterns pay, and which don't",
+        "line": "agentic-engineering: 41 agent design patterns, 34 runnable and 8 measured with and without, each with a self-quiz.",
+        "links": [
+          { "label": "Open the site", "url": "https://ljammula.github.io/agentic-engineering/" },
+          { "label": "Code", "url": "https://github.com/ljammula/agentic-engineering" }
+        ]
+      },
+      {
+        "group": "Learn the patterns",
+        "title": "Break a database, then fix it with the pattern",
+        "line": "software-design-patterns: 48 data-system patterns as deterministic Go simulations, each run without and with the pattern against 30 seeded faults.",
+        "links": [
+          { "label": "Open the site", "url": "https://ljammula.github.io/software-design-patterns/" },
+          { "label": "Code", "url": "https://github.com/ljammula/software-design-patterns" }
+        ]
+      }
     ]
   },
   "work": [
@@ -141,7 +199,7 @@
       "highlights": [
         "Built agent-approval-gate, an open-source approval layer: agents propose actions, a person approves, and code re-checks current state before anything executes. Default deny, one pending proposal per subject, every decision kept in a ledger.",
         "Implemented 22 agent design patterns (Gulli's Agentic Design Patterns plus Anthropic's Building effective agents), each switchable off by name; measured 10 of them live with and without the pattern on the same tasks: 5 wins, 1 tie and 4 with no gain, all published.",
-        "Seeded red team, an A2A inbox for outside agents, OpenTelemetry tracing and an approval console; a public learning site (https://ljammula.github.io/agentic-engineering/) teaches each pattern with its measured result, recorded runs and a spaced-repetition quiz."
+        "Seeded red team, an A2A inbox for outside agents, OpenTelemetry tracing and an approval console; a public learning site (https://ljammula.github.io/agentic-engineering/) teaches 41 agent patterns (34 runnable, 8 measured with and without), each with recorded runs and a spaced-repetition quiz."
       ],
       "url": "https://github.com/ljammula/agent-approval-gate",
       "keywords": ["Go", "Python", "AI Agents", "Agent Evaluation", "A2A", "MCP"],
@@ -180,7 +238,8 @@
       "highlights": [
         "Harden and customize the Pi coding-agent harness for daily use: a pinned TypeScript contract test suite, a current-diff quality gate, project-scoped configuration overlays, stack-aware routing, an external-effect guard, symlink-safe path checks, versioned trace records, and a Docker containment profile.",
         "Design and run controlled agentic-coding benchmarks (Harbor framework, blinded model-based review, replicated trials) comparing four agent harnesses — Claude Code, Codex CLI, Copilot CLI, and Pi — across Go and Flutter/Dart tasks; also evaluates OpenClaw as a fifth.",
-        "Diagnosed a decoding-configuration regression (disabled reasoning, undocumented greedy decoding) that flipped a replicated coding-benchmark result from 0/4 to 4/4, and built supporting evaluation tooling (stall detection, wall-clock budget nudging) used in later runs."
+        "Diagnosed a decoding-configuration regression (disabled reasoning, undocumented greedy decoding) that flipped a replicated coding-benchmark result from 0/4 to 4/4, and built supporting evaluation tooling (stall detection, wall-clock budget nudging) used in later runs.",
+        "Built agentic-engineering-starter (https://github.com/ljammula/agentic-engineering-starter): a frozen Go + React app and 20 coding tasks with hidden tests, run by a coding agent without and with each engineering practice; guarding external effects took outward actions from 8 to 0 over 9 seeded tasks."
       ],
       "url": "https://github.com/ljammula/pi-harness",
       "keywords": ["Agentic AI", "AI Coding Agents", "LLM Evaluation", "TypeScript", "Docker"],
@@ -188,6 +247,20 @@
       "type": "application",
       "x-section": "Harness engineering & evaluation",
       "x-repo": { "name": "pi-harness", "url": "https://github.com/ljammula/pi-harness", "summary": "Extensions, skills and prompts that harden the pi coding agent: contract tests, a diff quality gate, an external-effect guard, Docker containment." }
+    },
+    {
+      "name": "software-design-patterns",
+      "description": "Data-system design patterns as deterministic Go simulations, each run without and with the pattern, with a learning site.",
+      "highlights": [
+        "Built 48 data-system design patterns (write-ahead logs, LSM trees, quorums, fencing tokens, change data capture, two-phase commit and more) as seeded Go simulations, each built from its original public paper and run without and with the pattern against 30 seeded faults.",
+        "Every run is byte-for-byte deterministic and checked in CI; a static learning site (https://ljammula.github.io/software-design-patterns/) asks before it tells, with a recorded trace behind each diagram."
+      ],
+      "url": "https://github.com/ljammula/software-design-patterns",
+      "keywords": ["Go", "Distributed Systems", "Databases", "Simulation"],
+      "roles": ["Sole developer"],
+      "type": "application",
+      "x-section": "Data-system design",
+      "x-repo": { "name": "software-design-patterns", "url": "https://github.com/ljammula/software-design-patterns", "summary": "48 data-system design patterns as deterministic Go simulations, each run without and with the pattern against 30 seeded faults. Learn them at https://ljammula.github.io/software-design-patterns/" }
     },
     {
       "name": "Local LLM infrastructure",
@@ -238,28 +311,32 @@
       "x-section": "Automation"
     },
     {
+      "name": "agentic-engineering",
+      "description": "Learning site for 41 agent design patterns and 8 practices for engineering with coding agents.",
+      "url": "https://ljammula.github.io/agentic-engineering/",
+      "keywords": ["AI Agents", "Agent Evaluation"],
+      "type": "application",
+      "x-repo": { "name": "agentic-engineering", "url": "https://github.com/ljammula/agentic-engineering", "summary": "Learning site for 41 agent design patterns (34 runnable, 8 measured with and without) and 8 practices for engineering with coding agents: https://ljammula.github.io/agentic-engineering/" }
+    },
+    {
+      "name": "agentic-engineering-starter",
+      "description": "A frozen app and 20 coding tasks with hidden tests that measure practices for engineering with coding agents.",
+      "url": "https://github.com/ljammula/agentic-engineering-starter",
+      "keywords": ["Go", "React", "LLM Evaluation"],
+      "type": "application",
+      "x-repo": { "name": "agentic-engineering-starter", "url": "https://github.com/ljammula/agentic-engineering-starter", "summary": "A frozen app and 20 coding tasks with hidden tests, run by a coding agent without and with each engineering practice." }
+    },
+    {
       "name": "todo-kafka-service",
       "description": "Go API whose writes flow through Kafka into Postgres, with Redis for caching and idempotency keys; idempotent consumers and redelivery on failure.",
       "url": "https://github.com/ljammula/todo-kafka-service",
       "keywords": ["Go", "Kafka", "PostgreSQL", "Redis"],
       "type": "application",
       "x-repo": { "name": "todo-kafka-service", "url": "https://github.com/ljammula/todo-kafka-service", "summary": "Go API whose writes flow through Kafka into Postgres, with Redis for caching and idempotency keys; idempotent consumers and redelivery on failure." }
-    },
-    {
-      "name": "my-mario",
-      "description": "A Super Mario Bros 1985-style browser game, HTML5 Canvas + vanilla JS, live on GitHub Pages.",
-      "url": "https://ljammula.github.io/my-mario/",
-      "keywords": ["JavaScript", "HTML5 Canvas"],
-      "type": "application",
-      "x-repo": { "name": "my-mario", "url": "https://github.com/ljammula/my-mario", "summary": "A Super Mario–style browser game, live on GitHub Pages at https://ljammula.github.io/my-mario/." }
     }
   ],
   "education": [
-    {
-      "institution": "Jawaharlal Nehru Technological University (JNTU), India",
-      "studyType": "Bachelor of Technology",
-      "area": "Computer Science and Engineering"
-    }
+    { "institution": "Jawaharlal Nehru Technological University (JNTU), India", "studyType": "Bachelor of Technology", "area": "Computer Science and Engineering" }
   ],
   "skills": [
     {
@@ -271,9 +348,5 @@
       "keywords": ["Agentic AI Systems", "AI Coding Agents", "Model Context Protocol (MCP)", "Agent2Agent Protocol (A2A)", "LLM Evaluation & Benchmarking", "RAG (pgvector, hybrid search, reranking)", "Temporal", "Local LLM Inference (Apple MLX)", "Docker", "TypeScript", "Flutter", "Firebase", "Google Cloud Run", "Swift"]
     }
   ],
-  "meta": {
-    "canonical": "https://narsimha-jammula-dev.github.io/resume.json",
-    "version": "v2.1.0",
-    "lastModified": "2026-12-02"
-  }
+  "meta": { "canonical": "https://narsimha-jammula-dev.github.io/resume.json", "version": "v2.2.0", "lastModified": "2026-12-05" }
 }
