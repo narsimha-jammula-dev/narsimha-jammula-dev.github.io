@@ -81,6 +81,50 @@ software-design-patterns (https://github.com/ljammula/software-design-patterns)
   site (https://ljammula.github.io/software-design-patterns/) asks before it
   tells, with a recorded trace behind each diagram.
 
+Legal research with code-checked citations
+- Built a legal-research RAG system over 38,848 court judgments (626,428
+  paragraphs): hybrid full-text and pgvector search, statute expansion,
+  authority ranking and cross-encoder reranking.
+- Every answer cites a stored paragraph; a code verifier (not the model) checks
+  that each citation resolves and each quote matches, regenerates once on
+  failure, and declines out-of-scope or outcome-prediction questions before any
+  model call.
+- The proof of concept passed its exit bar; a lawyer pilot and a citizen iPhone
+  app (in TestFlight) are in progress. The 100-question test set is self-written
+  and not yet audited by an advocate.
+
+Building a real backend with ticket-to-pr
+- Wrote the tickets and reviewed the pull requests; 12 tickets merged (Postgres,
+  Redis, Kafka: seat holds, idempotent booking, an outbox relay, refunds, rate
+  limits, keyset paging and bug fixes).
+
+Local-first call memory
+- Mac and iPhone capture apps upload call audio to a home server that
+  transcribes it with Whisper large-v3, writes a summary into an Obsidian vault,
+  and makes calls searchable by keyword or meaning from a CLI, Obsidian, or
+  Claude via MCP.
+
+Local LLM infrastructure
+- Ran local inference for code, chat, web search and speech-to-text first on a
+  two-host NVIDIA DGX Spark cluster (llama-swap behind a LiteLLM proxy), then on
+  a consolidated Apple MLX stack on a Mac Studio M3 Ultra.
+
+Personal multi-agent assistant
+- Coding, research and Kanban-style orchestrator agent profiles, each with its
+  own persona and skills, driven by cron-scheduled prompts.
+
+Agent-run research with a decision gate
+- A nightly batch writes a research report per covered ticker against a local
+  Qwen model; only schema-validated, deterministic decision packets can enter
+  the proposal ledger, so model output stays research.
+
+Cross-platform apps
+- An everyday productivity app (Today briefing, reminders, checklists, habits,
+  routines) from one Flutter codebase for web, iOS and Android, with home-screen
+  widgets, on a Go API.
+- A personal budgeting app (Go + Flutter, macOS, Windows, Linux, web, iOS) with
+  CSV import and a pure-Go SQLite backend.
+
 PROFESSIONAL EXPERIENCE
 
 Senior Engineering Manager | A US e-commerce company | Dallas, TX (Remote) | Jun 2022-Present

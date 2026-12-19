@@ -278,6 +278,86 @@
       "x-repo": { "name": "software-design-patterns", "url": "https://github.com/ljammula/software-design-patterns", "summary": "48 data-system design patterns as deterministic Go simulations run without and with the pattern: 32 scored against 30 seeded faults, 16 on a cost metric. Learn them at https://ljammula.github.io/software-design-patterns/" }
     },
     {
+      "name": "Legal research with code-checked citations",
+      "description": "Legal research and drafting for Indian matrimonial criminal law, where code checks every citation before a lawyer sees it. Private; details on request.",
+      "highlights": [
+        "Built a legal-research RAG system over 38,848 court judgments (626,428 paragraphs): hybrid full-text and pgvector search, statute expansion, authority ranking and cross-encoder reranking.",
+        "Every answer cites a stored paragraph; a code verifier (not the model) checks that each citation resolves and each quote matches, regenerates once on failure, and declines out-of-scope or outcome-prediction questions before any model call.",
+        "The proof of concept passed its exit bar; a lawyer pilot and a citizen iPhone app (in TestFlight) are in progress. The 100-question test set is self-written and not yet audited by an advocate."
+      ],
+      "keywords": ["RAG", "pgvector", "PostgreSQL", "Go", "LLM Evaluation"],
+      "roles": ["Sole developer"],
+      "type": "application",
+      "x-section": "Grounded RAG"
+    },
+    {
+      "name": "Building a real backend with ticket-to-pr",
+      "description": "A Go booking backend built ticket by ticket by coding agents through ticket-to-pr. Private; details on request.",
+      "highlights": [
+        "Wrote the tickets and reviewed the pull requests; 12 tickets merged (Postgres, Redis, Kafka: seat holds, idempotent booking, an outbox relay, refunds, rate limits, keyset paging and bug fixes)."
+      ],
+      "keywords": ["AI Coding Agents", "Go", "PostgreSQL", "Redis", "Kafka"],
+      "roles": ["Sole developer"],
+      "type": "application",
+      "x-section": "Agent platform in use"
+    },
+    {
+      "name": "Local-first call memory",
+      "description": "Private, local-first memory for calls and meetings. Private; details on request.",
+      "highlights": [
+        "Mac and iPhone capture apps upload call audio to a home server that transcribes it with Whisper large-v3, writes a summary into an Obsidian vault, and makes calls searchable by keyword or meaning from a CLI, Obsidian, or Claude via MCP."
+      ],
+      "keywords": ["Swift", "Whisper", "MCP", "Python", "Local-first"],
+      "roles": ["Sole developer"],
+      "type": "application",
+      "x-section": "Local-first AI"
+    },
+    {
+      "name": "Local LLM infrastructure",
+      "description": "Multi-model local LLM inference across two hardware generations. Private; details on request.",
+      "highlights": [
+        "Ran local inference for code, chat, web search and speech-to-text first on a two-host NVIDIA DGX Spark cluster (llama-swap behind a LiteLLM proxy), then on a consolidated Apple MLX stack on a Mac Studio M3 Ultra."
+      ],
+      "keywords": ["Apple MLX", "Local LLM Inference", "Infrastructure"],
+      "roles": ["Sole developer"],
+      "type": "application",
+      "x-section": "Infrastructure"
+    },
+    {
+      "name": "Personal multi-agent assistant",
+      "description": "A personal AI assistant built on distinct agent profiles, driven by scheduled prompts. Private; details on request.",
+      "highlights": [
+        "Coding, research and Kanban-style orchestrator agent profiles, each with its own persona and skills, driven by cron-scheduled prompts."
+      ],
+      "keywords": ["Agentic AI", "Multi-agent Systems", "Automation"],
+      "roles": ["Sole developer"],
+      "type": "application",
+      "x-section": "Multi-agent systems"
+    },
+    {
+      "name": "Agent-run research with a decision gate",
+      "description": "A nightly financial-research pipeline on a local model, with a gated decision layer. Private; details on request.",
+      "highlights": [
+        "A nightly batch writes a research report per covered ticker against a local Qwen model; only schema-validated, deterministic decision packets can enter the proposal ledger, so model output stays research."
+      ],
+      "keywords": ["Agentic AI", "Automation", "Local LLM"],
+      "roles": ["Sole developer"],
+      "type": "application",
+      "x-section": "Automation"
+    },
+    {
+      "name": "Cross-platform apps",
+      "description": "Two Go + Flutter apps. Private; details on request.",
+      "highlights": [
+        "An everyday productivity app (Today briefing, reminders, checklists, habits, routines) from one Flutter codebase for web, iOS and Android, with home-screen widgets, on a Go API.",
+        "A personal budgeting app (Go + Flutter, macOS, Windows, Linux, web, iOS) with CSV import and a pure-Go SQLite backend."
+      ],
+      "keywords": ["Flutter", "Go", "SQLite"],
+      "roles": ["Sole developer"],
+      "type": "application",
+      "x-section": "Cross-platform product"
+    },
+    {
       "name": "agentic-engineering",
       "description": "Learning site for 41 agent design patterns and 8 practices for engineering with coding agents.",
       "url": "https://ljammula.github.io/agentic-engineering/",

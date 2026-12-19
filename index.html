@@ -582,6 +582,65 @@
             <li>Every run is byte-for-byte deterministic and checked in CI; a static learning site (<a href="https://ljammula.github.io/software-design-patterns/">ljammula.github.io/software-design-patterns</a>) asks before it tells, with a recorded trace behind each diagram.</li>
           </ul>
         </article>
+
+        <article class="role">
+          <span class="role-tag">Grounded RAG</span>
+          <div class="role-head"><span class="role-title">Legal research with code-checked citations</span></div>
+          <ul class="bullets">
+            <li>Built a legal-research RAG system over 38,848 court judgments (626,428 paragraphs): hybrid full-text and pgvector search, statute expansion, authority ranking and cross-encoder reranking.</li>
+            <li>Every answer cites a stored paragraph; a code verifier (not the model) checks that each citation resolves and each quote matches, regenerates once on failure, and declines out-of-scope or outcome-prediction questions before any model call.</li>
+            <li>The proof of concept passed its exit bar; a lawyer pilot and a citizen iPhone app (in TestFlight) are in progress. The 100-question test set is self-written and not yet audited by an advocate.</li>
+          </ul>
+        </article>
+
+        <article class="role">
+          <span class="role-tag">Agent platform in use</span>
+          <div class="role-head"><span class="role-title">Building a real backend with ticket-to-pr</span></div>
+          <ul class="bullets">
+            <li>Wrote the tickets and reviewed the pull requests; 12 tickets merged (Postgres, Redis, Kafka: seat holds, idempotent booking, an outbox relay, refunds, rate limits, keyset paging and bug fixes).</li>
+          </ul>
+        </article>
+
+        <article class="role">
+          <span class="role-tag">Local-first AI</span>
+          <div class="role-head"><span class="role-title">Local-first call memory</span></div>
+          <ul class="bullets">
+            <li>Mac and iPhone capture apps upload call audio to a home server that transcribes it with Whisper large-v3, writes a summary into an Obsidian vault, and makes calls searchable by keyword or meaning from a CLI, Obsidian, or Claude via MCP.</li>
+          </ul>
+        </article>
+
+        <article class="role">
+          <span class="role-tag">Infrastructure</span>
+          <div class="role-head"><span class="role-title">Local LLM infrastructure</span></div>
+          <ul class="bullets">
+            <li>Ran local inference for code, chat, web search and speech-to-text first on a two-host NVIDIA DGX Spark cluster (llama-swap behind a LiteLLM proxy), then on a consolidated Apple MLX stack on a Mac Studio M3 Ultra.</li>
+          </ul>
+        </article>
+
+        <article class="role">
+          <span class="role-tag">Multi-agent systems</span>
+          <div class="role-head"><span class="role-title">Personal multi-agent assistant</span></div>
+          <ul class="bullets">
+            <li>Coding, research and Kanban-style orchestrator agent profiles, each with its own persona and skills, driven by cron-scheduled prompts.</li>
+          </ul>
+        </article>
+
+        <article class="role">
+          <span class="role-tag">Automation</span>
+          <div class="role-head"><span class="role-title">Agent-run research with a decision gate</span></div>
+          <ul class="bullets">
+            <li>A nightly batch writes a research report per covered ticker against a local Qwen model; only schema-validated, deterministic decision packets can enter the proposal ledger, so model output stays research.</li>
+          </ul>
+        </article>
+
+        <article class="role">
+          <span class="role-tag">Cross-platform product</span>
+          <div class="role-head"><span class="role-title">Cross-platform apps</span></div>
+          <ul class="bullets">
+            <li>An everyday productivity app (Today briefing, reminders, checklists, habits, routines) from one Flutter codebase for web, iOS and Android, with home-screen widgets, on a Go API.</li>
+            <li>A personal budgeting app (Go + Flutter, macOS, Windows, Linux, web, iOS) with CSV import and a pure-Go SQLite backend.</li>
+          </ul>
+        </article>
       </section>
 
       <section id="experience">
