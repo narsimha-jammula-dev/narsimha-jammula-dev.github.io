@@ -235,5 +235,7 @@ PUBLIC REPOS
 - todo-kafka-service (https://github.com/ljammula/todo-kafka-service) - Go API
   whose writes flow through Kafka into Postgres, with Redis for caching and
   idempotency keys; idempotent consumers and redelivery on failure.
+- todo-service (https://github.com/ljammula/todo-service) - Go task API served
+  two ways: REST endpoints and MCP tools for agents, over an in-memory store.
 
 Machine-readable versions: https://narsimha-jammula-dev.github.io/resume.json (JSON Resume), https://narsimha-jammula-dev.github.io/resume.pdf
