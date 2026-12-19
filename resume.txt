@@ -136,7 +136,7 @@ Senior Engineering Manager | A US e-commerce company | Dallas, TX (Remote) | Jun
 - Coach and grow leads; promoted engineers from Associate Engineer to Engineer
   and from Engineer to Senior Engineer
 - Evolved the company's fulfillment promise toward faster, more flexible
-  delivery windows for customers
+  fulfillment for customers
 - Built a human-in-the-loop agent that automates manual fulfillment
   interventions, cutting multi-day work to under an hour and improving
   fulfillment quality
@@ -153,7 +153,7 @@ Senior Engineering Manager | A US e-commerce company | Dallas, TX (Remote) | Jun
 - Develop and maintain microservices in Go and Python on PostgreSQL, Redis,
   Kafka, and Docker
 
-Software Engineering Manager | A US healthcare communications company | Salt Lake City, UT | Dec 2020-Jun 2022
+Software Engineering Manager | CareXM | Salt Lake City, UT | Dec 2020-Jun 2022
 - Managed full-stack development and QA teams, onsite and offshore, delivering
   web, mobile (Xamarin), and desktop applications
 - Hired and built the development and QA teams
@@ -164,25 +164,25 @@ Software Engineering Manager | A US healthcare communications company | Salt Lak
 - Pioneered integration test automation, established on-call support & incident
   alerting
 
-Assistant Director, Data Science | A US consumer credit services company | Salt Lake City, UT | Mar 2020-Dec 2020
+Assistant Director, Data Science | Progrexion | Salt Lake City, UT | Mar 2020-Dec 2020
 - Managed Data Science, ML, and Software Development teams
 
-Lead Data Scientist / Senior Software Engineer | A US consumer credit services company | Salt Lake City, UT | Mar 2018-Mar 2020
+Lead Data Scientist / Senior Software Engineer | Progrexion | Salt Lake City, UT | Mar 2018-Mar 2020
 - Led ML model integration into application workflows, serving models behind
   RESTful services
 
-Data Scientist / Senior Software Engineer | A US consumer credit services company | Salt Lake City, UT | Aug 2017-Mar 2018
+Data Scientist / Senior Software Engineer | Progrexion | Salt Lake City, UT | Aug 2017-Mar 2018
 - Built ML models and the RESTful services and asynchronous batch processing
   around them
 
-Senior Java Software Engineer | A US consumer credit services company | Salt Lake City, UT | Oct 2016-Aug 2017
+Senior Java Software Engineer | Progrexion | Salt Lake City, UT | Oct 2016-Aug 2017
 - Built backend Java services
 
-Senior Application Development Consultant | A global investment bank (via an IT consulting firm) | Salt Lake City, UT | Apr 2015-Oct 2016
+Senior Application Development Consultant | A global investment bank (via NTT DATA) | Salt Lake City, UT | Apr 2015-Oct 2016
 - Client-facing consultant embedded with a global investment bank's engineering
   teams
 
-Senior Software Engineer | A global restaurant company (via an IT services firm) | Chicago, IL / Pune, India | Nov 2011-Apr 2015
+Senior Software Engineer | McDonald's Corporation (IGATE) | Chicago, IL / Pune, India | Nov 2011-Apr 2015
 - Designed and built Java RESTful services, from requirements gathering with
   business users through production release
 - Owned code reviews, testing (JUnit, Mockito), and UAT support

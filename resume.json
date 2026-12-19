@@ -107,7 +107,7 @@
         "Lead an engineering team building asynchronous microservices and agents, including business-critical services, for order fulfillment, with instrumentation, monitoring, and alerting built in",
         "Own the team's interview pipeline; recruited 3 engineers over the last two years",
         "Coach and grow leads; promoted engineers from Associate Engineer to Engineer and from Engineer to Senior Engineer",
-        "Evolved the company's fulfillment promise toward faster, more flexible delivery windows for customers",
+        "Evolved the company's fulfillment promise toward faster, more flexible fulfillment for customers",
         "Built a human-in-the-loop agent that automates manual fulfillment interventions, cutting multi-day work to under an hour and improving fulfillment quality",
         "Built ask-agents that let Operations and Customer Support self-serve answers, replacing manual engineering troubleshooting with agent-driven diagnosis and saving engineering time",
         "Hands-on architect for the team's services: data-store choices (PostgreSQL as system of record, Redis for caching and idempotency), Kafka event payloads, and API contracts between services",
@@ -117,7 +117,7 @@
       ]
     },
     {
-      "name": "A US healthcare communications company",
+      "name": "CareXM",
       "position": "Software Engineering Manager",
       "location": "Salt Lake City, UT",
       "startDate": "2020-12-01",
@@ -131,7 +131,7 @@
       ]
     },
     {
-      "name": "A US consumer credit services company",
+      "name": "Progrexion",
       "position": "Assistant Director, Data Science",
       "location": "Salt Lake City, UT",
       "startDate": "2020-03-01",
@@ -141,7 +141,7 @@
       ]
     },
     {
-      "name": "A US consumer credit services company",
+      "name": "Progrexion",
       "position": "Lead Data Scientist / Senior Software Engineer",
       "location": "Salt Lake City, UT",
       "startDate": "2018-03-01",
@@ -151,7 +151,7 @@
       ]
     },
     {
-      "name": "A US consumer credit services company",
+      "name": "Progrexion",
       "position": "Data Scientist / Senior Software Engineer",
       "location": "Salt Lake City, UT",
       "startDate": "2017-08-01",
@@ -161,7 +161,7 @@
       ]
     },
     {
-      "name": "A US consumer credit services company",
+      "name": "Progrexion",
       "position": "Senior Java Software Engineer",
       "location": "Salt Lake City, UT",
       "startDate": "2016-10-01",
@@ -171,7 +171,7 @@
       ]
     },
     {
-      "name": "A global investment bank (via an IT consulting firm)",
+      "name": "A global investment bank (via NTT DATA)",
       "position": "Senior Application Development Consultant",
       "location": "Salt Lake City, UT",
       "startDate": "2015-04-01",
@@ -181,7 +181,7 @@
       ]
     },
     {
-      "name": "A global restaurant company (via an IT services firm)",
+      "name": "McDonald's Corporation (IGATE)",
       "position": "Senior Software Engineer",
       "location": "Chicago, IL / Pune, India",
       "startDate": "2011-11-01",
