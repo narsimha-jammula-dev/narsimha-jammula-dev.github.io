@@ -23,6 +23,7 @@ present anywhere on this site.
 - Copy a working agent setup: agent-configs: the instructions, skills and hooks I run Claude Code, Codex and Copilot with; the practices above are exported from here. [Code](https://github.com/ljammula/agent-configs)
 - Harden a coding agent for a local model: pi-harness: a diff quality gate, an external-effect guard and Docker containment for the pi coding agent running on a local model. No with/without number is published yet. [Code](https://github.com/ljammula/pi-harness)
 - Let an agent act without handing it the keys: agent-approval-gate: agents propose, a person approves, and code re-reads the current state before anything runs, with a ledger of every decision. Of 10 patterns tested with and without on one model, 5 won; in the other 5 both arms passed every probe, so they showed no difference. [Learn the patterns](https://ljammula.github.io/agentic-engineering/), [Code](https://github.com/ljammula/agent-approval-gate)
+- Give agents the same API your apps use: todo-service: a Go task API served two ways, as REST endpoints and as MCP tools for agents, over an in-memory store. [Code](https://github.com/ljammula/todo-service)
 - See which agent patterns pay, and which don't: agentic-engineering: 41 agent design patterns, 34 runnable, and 8 patterns measured with and without (Claude Haiku and Codex, 3 runs each), each with a self-quiz. [Open the site](https://ljammula.github.io/agentic-engineering/), [Code](https://github.com/ljammula/agentic-engineering)
 - Break a database, then fix it with the pattern: software-design-patterns: 48 data-system patterns as deterministic Go simulations run without and with the pattern; 32 are scored against 30 seeded faults and 16 on a cost metric. [Open the site](https://ljammula.github.io/software-design-patterns/), [Code](https://github.com/ljammula/software-design-patterns)
 - An unattended agent factory, measured against bare Codex: buildgate: a coding agent builds in a sandbox with no network and a person merges. Over 10 tasks x 2 runs per arm it passed 17 of 20 to bare Codex's 19 of 20, within noise; 0 interventions in both arms. [Take the tour](https://ljammula.github.io/buildgate/), [See the evidence](https://github.com/ljammula/buildgate#why), [Code](https://github.com/ljammula/buildgate)
@@ -38,6 +39,7 @@ present anywhere on this site.
 - [agentic-engineering](https://github.com/ljammula/agentic-engineering)
 - [agentic-engineering-starter](https://github.com/ljammula/agentic-engineering-starter)
 - [todo-kafka-service](https://github.com/ljammula/todo-kafka-service)
+- [todo-service](https://github.com/ljammula/todo-service)
 
 ## Contact
 

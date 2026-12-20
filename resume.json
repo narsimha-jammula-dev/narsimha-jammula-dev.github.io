@@ -68,6 +68,14 @@
         ]
       },
       {
+        "group": "Let agents act in a business",
+        "title": "Give agents the same API your apps use",
+        "line": "todo-service: a Go task API served two ways, as REST endpoints and as MCP tools for agents, over an in-memory store.",
+        "links": [
+          { "label": "Code", "url": "https://github.com/ljammula/todo-service" }
+        ]
+      },
+      {
         "group": "Learn the patterns",
         "title": "See which agent patterns pay, and which don't",
         "line": "agentic-engineering: 41 agent design patterns, 34 runnable, and 8 patterns measured with and without (Claude Haiku and Codex, 3 runs each), each with a self-quiz.",
@@ -380,6 +388,14 @@
       "keywords": ["Go", "Kafka", "PostgreSQL", "Redis"],
       "type": "application",
       "x-repo": { "name": "todo-kafka-service", "url": "https://github.com/ljammula/todo-kafka-service", "summary": "Go API whose writes flow through Kafka into Postgres, with Redis for caching and idempotency keys; idempotent consumers and redelivery on failure." }
+    },
+    {
+      "name": "todo-service",
+      "description": "Go task API served two ways: REST endpoints and MCP tools for agents, over an in-memory store.",
+      "url": "https://github.com/ljammula/todo-service",
+      "keywords": ["Go", "REST", "MCP"],
+      "type": "application",
+      "x-repo": { "name": "todo-service", "url": "https://github.com/ljammula/todo-service", "summary": "Go task API served two ways: REST endpoints and MCP tools for agents, over an in-memory store." }
     }
   ],
   "education": [
@@ -395,5 +411,5 @@
       "keywords": ["Agentic AI Systems", "AI Coding Agents", "Model Context Protocol (MCP)", "Agent2Agent Protocol (A2A)", "LLM Evaluation & Benchmarking", "RAG (pgvector, hybrid search, reranking)", "Temporal", "Local LLM Inference (Apple MLX)", "Docker", "TypeScript", "Flutter", "Firebase", "Google Cloud Run", "Swift"]
     }
   ],
-  "meta": { "canonical": "https://narsimha-jammula-dev.github.io/resume.json", "version": "v2.3.0", "lastModified": "2026-12-18" }
+  "meta": { "canonical": "https://narsimha-jammula-dev.github.io/resume.json", "version": "v2.3.1", "lastModified": "2026-12-19" }
 }
