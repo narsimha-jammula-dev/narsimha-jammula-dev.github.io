@@ -88,9 +88,10 @@ Legal research with code-checked citations
   that each citation resolves and each quote matches, regenerates once on
   failure, and declines out-of-scope or outcome-prediction questions before any
   model call.
-- Still in development: the proof of concept passed its exit bar, and a citizen
-  iPhone app is in TestFlight. The 100-question test set is self-written and not
-  yet audited by an advocate.
+- Still in development: the proof of concept passed its exit bar, and a lawyer
+  workspace and a citizen iPhone app (in TestFlight) are in private testing, on
+  test documents only. The 100-question test set is self-written and not yet
+  audited by an advocate.
 
 Building a real backend with ticket-to-pr
 - Wrote the tickets and reviewed the pull requests; 12 tickets merged (Postgres,
