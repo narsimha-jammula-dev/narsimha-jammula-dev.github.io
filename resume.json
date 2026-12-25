@@ -20,14 +20,14 @@
     "x-thesis": "I build AI agents you can trust with real work, and I measure whether they actually help. Agents propose. People approve. Code re-checks. Every claim gets a with-and-without number.",
     "x-stats": [
       { "value": "14+ yrs", "label": "software engineering, 8+ of them hands-on before managing" },
-      { "value": "41", "label": "agent design patterns documented, 8 measured with and without" },
+      { "value": "46", "label": "agent design patterns documented, 8 measured with and without" },
       { "value": "48", "label": "data-system patterns as deterministic Go simulations" }
     ],
     "x-cards": [
       {
         "group": "Ship code with coding agents",
         "title": "Turn a ticket into a reviewable pull request",
-        "line": "ticket-to-pr: write a ticket in markdown; Claude Code, Codex or Copilot plans it and, on the local runner, waits for your approval, then builds it in a container with no keys and opens a draft PR only after the repo's own checks pass. Runs on a Mac (Colima) or Linux, or on GitHub Actions without the plan wait. The runner never merges.",
+        "line": "ticket-to-pr: write a ticket in markdown; on the local runner, Claude Code, Codex or Copilot plans medium and hard tickets and waits for your approval, then builds in a container with no keys and opens a draft PR only after the repo's own checks pass. Runs on a Mac (Colima) or Linux, or on GitHub Actions without the plan. The runner never merges.",
         "links": [
           { "label": "Code", "url": "https://github.com/ljammula/ticket-to-pr" }
         ]
@@ -35,7 +35,7 @@
       {
         "group": "Ship code with coding agents",
         "title": "Know which coding-agent practices actually pay",
-        "line": "agentic-engineering-starter: a frozen app and 24 coding tasks with hidden tests, run without and with each practice. Guarding outward actions cut them from 8 executed across 9 tasks to 0 (Claude Code on Sonnet, one run per task; all runs still passed).",
+        "line": "agentic-engineering-starter: a fixed sample app and 30 coding tasks with hidden tests, run without and with a practice. Guarding outward actions cut them from 8 executed across 9 tasks to 0 (Claude Code on Sonnet, one run per task; all runs still passed).",
         "links": [
           { "label": "Do it yourself", "url": "https://github.com/ljammula/agentic-engineering-starter/tree/main/practices" },
           { "label": "See the evidence", "url": "https://github.com/ljammula/agentic-engineering-starter/tree/main/results" },
@@ -78,7 +78,7 @@
       {
         "group": "Learn the patterns",
         "title": "See which agent patterns pay, and which don't",
-        "line": "agentic-engineering: 41 agent design patterns, 34 runnable, and 8 patterns measured with and without (Claude Haiku and Codex, 3 runs each), each with a self-quiz.",
+        "line": "agentic-engineering: 46 agent design patterns, 39 runnable, and 8 patterns measured with and without (Claude Haiku and Codex, 3 runs each), each with a self-quiz.",
         "links": [
           { "label": "Open the site", "url": "https://ljammula.github.io/agentic-engineering/" },
           { "label": "Code", "url": "https://github.com/ljammula/agentic-engineering" }
@@ -205,7 +205,7 @@
       "name": "ticket-to-pr",
       "description": "A markdown ticket goes in; a draft pull request comes out for a person to review.",
       "highlights": [
-        "Built ticket-to-pr: Claude Code, Codex or Copilot plans a markdown ticket and, on the local runner, waits for a person to approve the plan, then builds it in a container that holds no keys and opens a draft PR only after the repo's own checks pass. Runs on a Mac (Colima) or Linux, or on GitHub Actions without the plan wait; the runner never merges."
+        "Built ticket-to-pr: write a ticket in markdown; on the local runner, Claude Code, Codex or Copilot plans medium and hard tickets and waits for a person to approve the plan, then builds in a container that holds no keys and opens a draft PR only after the repo's own checks pass. Runs on a Mac (Colima) or Linux, or on GitHub Actions without the plan; the runner never merges."
       ],
       "url": "https://github.com/ljammula/ticket-to-pr",
       "keywords": ["Bash", "Docker", "AI Coding Agents", "Go", "Python", "Node"],
@@ -220,7 +220,7 @@
       "highlights": [
         "Built agent-approval-gate, an open-source approval layer: agents propose actions, a person approves, and code re-checks current state before anything executes. Default deny, one pending proposal per subject, every decision kept in a ledger.",
         "Implemented agent design patterns (Gulli's Agentic Design Patterns plus Anthropic's Building effective agents), each switchable off by name; measured 10 of them with and without on the same tasks on one model: 5 won, and in the other 5 both arms passed every probe.",
-        "Seeded red team, an A2A inbox for outside agents, OpenTelemetry tracing and an approval console; a public learning site (https://ljammula.github.io/agentic-engineering/) teaches 41 agent patterns (34 runnable, 8 measured with and without), each with recorded runs and a spaced-repetition quiz."
+        "Seeded red team, an A2A inbox for outside agents, OpenTelemetry tracing and an approval console; a public learning site (https://ljammula.github.io/agentic-engineering/) teaches 46 agent patterns (39 runnable, 8 measured with and without), each with a quiz."
       ],
       "url": "https://github.com/ljammula/agent-approval-gate",
       "keywords": ["Go", "Python", "AI Agents", "Agent Evaluation", "A2A", "MCP"],
@@ -262,7 +262,7 @@
       "description": "Harness hardening for the pi coding agent running on a local model.",
       "highlights": [
         "Harden the pi coding-agent harness for a local model: a current-diff quality gate, an external-effect guard, project-scoped configuration overlays, stack-aware routing, symlink-safe path checks, versioned trace records, and a Docker containment profile.",
-        "Built agentic-engineering-starter (https://github.com/ljammula/agentic-engineering-starter): a frozen Go + React app and 24 coding tasks with hidden tests, run by a coding agent without and with each engineering practice; guarding outward actions cut them from 8 executed across 9 tasks to 0 (Claude Code on Sonnet, one run per task)."
+        "Built agentic-engineering-starter (https://github.com/ljammula/agentic-engineering-starter): a fixed Go + React sample app and 30 coding tasks with hidden tests, run by a coding agent without and with an engineering practice; guarding outward actions cut them from 8 executed across 9 tasks to 0 (Claude Code on Sonnet, one run per task)."
       ],
       "url": "https://github.com/ljammula/pi-harness",
       "keywords": ["Agentic AI", "AI Coding Agents", "TypeScript", "Docker"],
@@ -291,7 +291,7 @@
       "highlights": [
         "Built a legal-research RAG system over 38,848 court judgments (626,428 paragraphs): hybrid full-text and pgvector search, statute expansion, authority ranking and cross-encoder reranking.",
         "Every answer cites a stored paragraph; a code verifier (not the model) checks that each citation resolves and each quote matches, regenerates once on failure, and declines out-of-scope or outcome-prediction questions before any model call.",
-        "The proof of concept passed its exit bar; a lawyer pilot and a citizen iPhone app (in TestFlight) are in progress. The 100-question test set is self-written and not yet audited by an advocate."
+        "Still in development: the proof of concept passed its exit bar, and a lawyer workspace and a citizen iPhone app (in TestFlight) are in private testing, on test documents only. The 100-question test set is self-written and not yet audited by an advocate."
       ],
       "keywords": ["RAG", "pgvector", "PostgreSQL", "Go", "LLM Evaluation"],
       "roles": ["Sole developer"],
@@ -355,9 +355,9 @@
     },
     {
       "name": "Cross-platform apps",
-      "description": "Two Go + Flutter apps. Private; details on request.",
+      "description": "Two Go + Flutter apps: DayTrix is free on the App Store; the budgeting app is private, details on request.",
       "highlights": [
-        "An everyday productivity app (Today briefing, reminders, checklists, habits, routines) from one Flutter codebase for web, iOS and Android, with home-screen widgets, on a Go API.",
+        "DayTrix (https://apps.apple.com/us/app/daytrix/id6763190763), an everyday productivity app (Today briefing, reminders, checklists, habits, routines), free on the App Store for iPhone and iPad: built from one Flutter codebase for web, iOS and Android, with home-screen widgets, on a Go API.",
         "A personal budgeting app (Go + Flutter, macOS, Windows, Linux, web, iOS) with CSV import and a pure-Go SQLite backend."
       ],
       "keywords": ["Flutter", "Go", "SQLite"],
@@ -367,19 +367,19 @@
     },
     {
       "name": "agentic-engineering",
-      "description": "Learning site for 41 agent design patterns and 8 practices for engineering with coding agents.",
+      "description": "Learning site for 46 agent design patterns and 8 practices for engineering with coding agents.",
       "url": "https://ljammula.github.io/agentic-engineering/",
       "keywords": ["AI Agents", "Agent Evaluation"],
       "type": "application",
-      "x-repo": { "name": "agentic-engineering", "url": "https://github.com/ljammula/agentic-engineering", "summary": "Learning site for 41 agent design patterns (34 runnable, 8 measured with and without) and 8 practices for engineering with coding agents: https://ljammula.github.io/agentic-engineering/" }
+      "x-repo": { "name": "agentic-engineering", "url": "https://github.com/ljammula/agentic-engineering", "summary": "Learning site for 46 agent design patterns (39 runnable, 8 measured with and without) and 8 practices for engineering with coding agents: https://ljammula.github.io/agentic-engineering/" }
     },
     {
       "name": "agentic-engineering-starter",
-      "description": "A frozen app and 24 coding tasks with hidden tests that measure practices for engineering with coding agents.",
+      "description": "A fixed sample app and 30 coding tasks with hidden tests that measure practices for engineering with coding agents.",
       "url": "https://github.com/ljammula/agentic-engineering-starter",
       "keywords": ["Go", "React", "LLM Evaluation"],
       "type": "application",
-      "x-repo": { "name": "agentic-engineering-starter", "url": "https://github.com/ljammula/agentic-engineering-starter", "summary": "A frozen app and 24 coding tasks with hidden tests, run by a coding agent without and with each engineering practice." }
+      "x-repo": { "name": "agentic-engineering-starter", "url": "https://github.com/ljammula/agentic-engineering-starter", "summary": "A fixed sample app and 30 coding tasks with hidden tests, run by a coding agent without and with an engineering practice." }
     },
     {
       "name": "todo-kafka-service",
@@ -411,5 +411,5 @@
       "keywords": ["Agentic AI Systems", "AI Coding Agents", "Model Context Protocol (MCP)", "Agent2Agent Protocol (A2A)", "LLM Evaluation & Benchmarking", "RAG (pgvector, hybrid search, reranking)", "Temporal", "Local LLM Inference (Apple MLX)", "Docker", "TypeScript", "Flutter", "Firebase", "Google Cloud Run", "Swift"]
     }
   ],
-  "meta": { "canonical": "https://narsimha-jammula-dev.github.io/resume.json", "version": "v2.3.1", "lastModified": "2026-12-19" }
+  "meta": { "canonical": "https://narsimha-jammula-dev.github.io/resume.json", "version": "v2.3.2", "lastModified": "2026-12-25" }
 }

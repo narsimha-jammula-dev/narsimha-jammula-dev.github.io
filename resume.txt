@@ -23,11 +23,11 @@ underlying repositories are private; the public ones are listed under PUBLIC
 REPOS.
 
 ticket-to-pr (https://github.com/ljammula/ticket-to-pr)
-- Built ticket-to-pr: Claude Code, Codex or Copilot plans a markdown ticket and,
-  on the local runner, waits for a person to approve the plan, then builds it in
-  a container that holds no keys and opens a draft PR only after the repo's own
-  checks pass. Runs on a Mac (Colima) or Linux, or on GitHub Actions without the
-  plan wait; the runner never merges.
+- Built ticket-to-pr: write a ticket in markdown; on the local runner, Claude
+  Code, Codex or Copilot plans medium and hard tickets and waits for a person to
+  approve the plan, then builds in a container that holds no keys and opens a
+  draft PR only after the repo's own checks pass. Runs on a Mac (Colima) or
+  Linux, or on GitHub Actions without the plan; the runner never merges.
 
 agent-approval-gate (https://github.com/ljammula/agent-approval-gate)
 - Built agent-approval-gate, an open-source approval layer: agents propose
@@ -40,9 +40,8 @@ agent-approval-gate (https://github.com/ljammula/agent-approval-gate)
   other 5 both arms passed every probe.
 - Seeded red team, an A2A inbox for outside agents, OpenTelemetry tracing and an
   approval console; a public learning site
-  (https://ljammula.github.io/agentic-engineering/) teaches 41 agent patterns
-  (34 runnable, 8 measured with and without), each with recorded runs and a
-  spaced-repetition quiz.
+  (https://ljammula.github.io/agentic-engineering/) teaches 46 agent patterns
+  (39 runnable, 8 measured with and without), each with a quiz.
 
 agent-configs (https://github.com/ljammula/agent-configs)
 - Instructions, skills, hooks and mods for Claude Code, Codex, Copilot and pi,
@@ -66,10 +65,10 @@ Coding-agent harness engineering & evaluation (https://github.com/ljammula/pi-ha
   stack-aware routing, symlink-safe path checks, versioned trace records, and a
   Docker containment profile.
 - Built agentic-engineering-starter
-  (https://github.com/ljammula/agentic-engineering-starter): a frozen Go + React
-  app and 24 coding tasks with hidden tests, run by a coding agent without and
-  with each engineering practice; guarding outward actions cut them from 8
-  executed across 9 tasks to 0 (Claude Code on Sonnet, one run per task).
+  (https://github.com/ljammula/agentic-engineering-starter): a fixed Go + React
+  sample app and 30 coding tasks with hidden tests, run by a coding agent
+  without and with an engineering practice; guarding outward actions cut them
+  from 8 executed across 9 tasks to 0 (Claude Code on Sonnet, one run per task).
 
 software-design-patterns (https://github.com/ljammula/software-design-patterns)
 - Built 48 data-system design patterns (write-ahead logs, LSM trees, quorums,
@@ -89,9 +88,10 @@ Legal research with code-checked citations
   that each citation resolves and each quote matches, regenerates once on
   failure, and declines out-of-scope or outcome-prediction questions before any
   model call.
-- The proof of concept passed its exit bar; a lawyer pilot and a citizen iPhone
-  app (in TestFlight) are in progress. The 100-question test set is self-written
-  and not yet audited by an advocate.
+- Still in development: the proof of concept passed its exit bar, and a lawyer
+  workspace and a citizen iPhone app (in TestFlight) are in private testing, on
+  test documents only. The 100-question test set is self-written and not yet
+  audited by an advocate.
 
 Building a real backend with ticket-to-pr
 - Wrote the tickets and reviewed the pull requests; 12 tickets merged (Postgres,
@@ -119,9 +119,10 @@ Agent-run research with a decision gate
   the proposal ledger, so model output stays research.
 
 Cross-platform apps
-- An everyday productivity app (Today briefing, reminders, checklists, habits,
-  routines) from one Flutter codebase for web, iOS and Android, with home-screen
-  widgets, on a Go API.
+- DayTrix (https://apps.apple.com/us/app/daytrix/id6763190763), an everyday
+  productivity app (Today briefing, reminders, checklists, habits, routines),
+  free on the App Store for iPhone and iPad: built from one Flutter codebase for
+  web, iOS and Android, with home-screen widgets, on a Go API.
 - A personal budgeting app (Go + Flutter, macOS, Windows, Linux, web, iOS) with
   CSV import and a pure-Go SQLite backend.
 
@@ -225,13 +226,13 @@ PUBLIC REPOS
   scored against 30 seeded faults, 16 on a cost metric. Learn them at
   https://ljammula.github.io/software-design-patterns/
 - agentic-engineering (https://github.com/ljammula/agentic-engineering) -
-  Learning site for 41 agent design patterns (34 runnable, 8 measured with and
+  Learning site for 46 agent design patterns (39 runnable, 8 measured with and
   without) and 8 practices for engineering with coding agents:
   https://ljammula.github.io/agentic-engineering/
 - agentic-engineering-starter
-  (https://github.com/ljammula/agentic-engineering-starter) - A frozen app and
-  24 coding tasks with hidden tests, run by a coding agent without and with each
-  engineering practice.
+  (https://github.com/ljammula/agentic-engineering-starter) - A fixed sample app
+  and 30 coding tasks with hidden tests, run by a coding agent without and with
+  an engineering practice.
 - todo-kafka-service (https://github.com/ljammula/todo-kafka-service) - Go API
   whose writes flow through Kafka into Postgres, with Redis for caching and
   idempotency keys; idempotent consumers and redelivery on failure.
