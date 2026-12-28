@@ -27,9 +27,9 @@ ticket-to-pr (https://github.com/ljammula/ticket-to-pr)
   Code, Codex or Copilot plans medium and hard tickets and waits for a person to
   approve the plan, then builds in a container that holds no keys and opens a
   draft PR only after the repo's own checks pass. Runs on a Mac (Colima) or
-  Linux, or on GitHub Actions without the plan; the runner never merges. On 35
-  tasks, with the plan skipped and one run per arm, it passed 34 to the bare
-  agent's 35: no gain shown, on tasks too easy to separate the two.
+  Linux, or on GitHub Actions without the plan; the runner never merges. No
+  with-and-without gain measured yet: on 35 tasks, Opus 5.6 alone already passed
+  all 35 (34 through the runner, plan off), so they were too easy to tell.
 
 agent-approval-gate (https://github.com/ljammula/agent-approval-gate)
 - Built agent-approval-gate, an open-source approval layer: agents propose
