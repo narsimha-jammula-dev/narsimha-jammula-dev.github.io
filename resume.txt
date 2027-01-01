@@ -42,8 +42,8 @@ agent-approval-gate (https://github.com/ljammula/agent-approval-gate)
   other 5 both arms passed every probe.
 - Seeded red team, an A2A inbox for outside agents, OpenTelemetry tracing and an
   approval console; a public learning site
-  (https://ljammula.github.io/agentic-engineering/) teaches 46 agent patterns
-  (39 runnable, 8 measured with and without), each with a quiz.
+  (https://ljammula.github.io/agentic-engineering/) teaches 47 agent patterns
+  (all runnable, 8 measured with and without), each with a quiz.
 
 agent-configs (https://github.com/ljammula/agent-configs)
 - Instructions, skills, hooks and mods for Claude Code, Codex, Copilot and pi,
@@ -228,7 +228,7 @@ PUBLIC REPOS
   scored against 30 seeded faults, 16 on a cost metric. Learn them at
   https://ljammula.github.io/software-design-patterns/
 - agentic-engineering (https://github.com/ljammula/agentic-engineering) -
-  Learning site for 46 agent design patterns (39 runnable, 8 measured with and
+  Learning site for 47 agent design patterns (all runnable, 8 measured with and
   without) and 8 practices for engineering with coding agents:
   https://ljammula.github.io/agentic-engineering/
 - agentic-engineering-starter

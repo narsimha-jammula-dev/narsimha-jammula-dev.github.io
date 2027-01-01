@@ -20,10 +20,18 @@
     "x-thesis": "I build AI agents you can trust with real work, and I measure whether they actually help. Agents propose. People approve. Code re-checks. Every claim gets a with-and-without number.",
     "x-stats": [
       { "value": "14+ yrs", "label": "software engineering, 8+ of them hands-on before managing" },
-      { "value": "46", "label": "agent design patterns documented, 8 measured with and without" },
+      { "value": "47", "label": "agent design patterns documented, 8 measured with and without" },
       { "value": "48", "label": "data-system patterns as deterministic Go simulations" }
     ],
     "x-cards": [
+      {
+        "group": "Shipped apps",
+        "title": "Plan the day in one app",
+        "line": "DayTrix: reminders, checklists, notes, routines, habits and a daily briefing in one app, for planning on your own or together. Free on the App Store for iPhone and iPad; Flutter on a Go API.",
+        "links": [
+          { "label": "App Store", "url": "https://apps.apple.com/us/app/daytrix/id6763190763" }
+        ]
+      },
       {
         "group": "Ship code with coding agents",
         "title": "Turn a ticket into a reviewable pull request",
@@ -78,7 +86,7 @@
       {
         "group": "Learn the patterns",
         "title": "See which agent patterns pay, and which don't",
-        "line": "agentic-engineering: 46 agent design patterns, 39 runnable, and 8 patterns measured with and without (Claude Haiku and Codex, 3 runs each), each with a self-quiz.",
+        "line": "agentic-engineering: 47 agent design patterns, each with a runnable example and a self-quiz, and 8 of them measured with and without (Claude Haiku and Codex, 3 runs each).",
         "links": [
           { "label": "Open the site", "url": "https://ljammula.github.io/agentic-engineering/" },
           { "label": "Code", "url": "https://github.com/ljammula/agentic-engineering" }
@@ -220,7 +228,7 @@
       "highlights": [
         "Built agent-approval-gate, an open-source approval layer: agents propose actions, a person approves, and code re-checks current state before anything executes. Default deny, one pending proposal per subject, every decision kept in a ledger.",
         "Implemented agent design patterns (Gulli's Agentic Design Patterns plus Anthropic's Building effective agents), each switchable off by name; measured 10 of them with and without on the same tasks on one model: 5 won, and in the other 5 both arms passed every probe.",
-        "Seeded red team, an A2A inbox for outside agents, OpenTelemetry tracing and an approval console; a public learning site (https://ljammula.github.io/agentic-engineering/) teaches 46 agent patterns (39 runnable, 8 measured with and without), each with a quiz."
+        "Seeded red team, an A2A inbox for outside agents, OpenTelemetry tracing and an approval console; a public learning site (https://ljammula.github.io/agentic-engineering/) teaches 47 agent patterns (all runnable, 8 measured with and without), each with a quiz."
       ],
       "url": "https://github.com/ljammula/agent-approval-gate",
       "keywords": ["Go", "Python", "AI Agents", "Agent Evaluation", "A2A", "MCP"],
@@ -367,11 +375,11 @@
     },
     {
       "name": "agentic-engineering",
-      "description": "Learning site for 46 agent design patterns and 8 practices for engineering with coding agents.",
+      "description": "Learning site for 47 agent design patterns and 8 practices for engineering with coding agents.",
       "url": "https://ljammula.github.io/agentic-engineering/",
       "keywords": ["AI Agents", "Agent Evaluation"],
       "type": "application",
-      "x-repo": { "name": "agentic-engineering", "url": "https://github.com/ljammula/agentic-engineering", "summary": "Learning site for 46 agent design patterns (39 runnable, 8 measured with and without) and 8 practices for engineering with coding agents: https://ljammula.github.io/agentic-engineering/" }
+      "x-repo": { "name": "agentic-engineering", "url": "https://github.com/ljammula/agentic-engineering", "summary": "Learning site for 47 agent design patterns (all runnable, 8 measured with and without) and 8 practices for engineering with coding agents: https://ljammula.github.io/agentic-engineering/" }
     },
     {
       "name": "agentic-engineering-starter",
@@ -411,5 +419,5 @@
       "keywords": ["Agentic AI Systems", "AI Coding Agents", "Model Context Protocol (MCP)", "Agent2Agent Protocol (A2A)", "LLM Evaluation & Benchmarking", "RAG (pgvector, hybrid search, reranking)", "Temporal", "Local LLM Inference (Apple MLX)", "Docker", "TypeScript", "Flutter", "Firebase", "Google Cloud Run", "Swift"]
     }
   ],
-  "meta": { "canonical": "https://narsimha-jammula-dev.github.io/resume.json", "version": "v2.3.3", "lastModified": "2026-12-28" }
+  "meta": { "canonical": "https://narsimha-jammula-dev.github.io/resume.json", "version": "v2.3.4", "lastModified": "2027-01-01" }
 }
